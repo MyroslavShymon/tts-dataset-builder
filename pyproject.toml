@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tts-dataset-builder"
+version = "1.0.0"
+description = "Advanced Ukrainian TTS Dataset Builder with Multi-Model Ensemble"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper==1.0.3",
+    "transformers",
+    "librosa==0.10.2",
+    "silero-vad==5.1.2",
+    "jiwer==3.0.4",
+    "num2words==0.5.13",
+    "soundfile==0.12.1",
+    "torch",
+    "torchaudio",
+    "tqdm",
+    # Залежності для EDA ноутбуків
+    "jupyter",
+    "pandas",
+    "matplotlib",
+    "seaborn"
+]

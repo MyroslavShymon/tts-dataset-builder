@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "sample_001",
+    "audio_file": "sample_001.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Добрий день, любі учні і учениці!",
+    "normalized_text": "Добрий день, любі учні і учениці!",
+    "model_scores_wer": {
+      "large-v2": 0.3333,
+      "large-v3": 0.3333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.3333,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.5,
+      "Yehor/w2v-xls-r-uk": 0.3667
+    },
+    "all_transcriptions": {
+      "large-v2": "Добрий день, любі учні і учениці!",
+      "large-v3": "Добрий день, любі учні і учениці!",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Добрий день, любі учні і учениці!",
+      "Respeecher/ukrainian-data2vec-asr": "добрий день любі учні і учениці",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "добрий день любі учній і учиниці",
+      "Yehor/w2v-xls-r-uk": "добрий день любі учні і учиниці"
+    }
+  },
+  {
+    "id": "sample_002",
+    "audio_file": "sample_002.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Сьогодні ми зробимо важливий крок до вашої фінансової самостійності.",
+    "normalized_text": "Сьогодні ми зробимо важливий крок до вашої фінансової самостійності.",
+    "model_scores_wer": {
+      "large-v2": 0.1333,
+      "large-v3": 0.1333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1333,
+      "Respeecher/ukrainian-data2vec-asr": 0.1333,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1333,
+      "Yehor/w2v-xls-r-uk": 0.1333
+    },
+    "all_transcriptions": {
+      "large-v2": "Сьогодні ми зробимо важливий крок до вашої фінансової самостійності.",
+      "large-v3": "Сьогодні ми зробимо важливий крок до вашої фінансової самостійності.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Сьогодні ми зробимо важливий крок до вашої фінансової самостійності.",
+      "Respeecher/ukrainian-data2vec-asr": "сьогодні ми зробимо важливий крок до вашої фінансової самостійності",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "сьогодні ми зробимо важливий крок до вашої фінансової самостійності",
+      "Yehor/w2v-xls-r-uk": "сьогодні ми зробимо важливий крок до вашої фінансової самостійності"
+    }
+  },
+  {
+    "id": "sample_003",
+    "audio_file": "sample_003.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту.",
+    "normalized_text": "Адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту.",
+    "model_scores_wer": {
+      "large-v2": 0.1,
+      "large-v3": 0.1,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1,
+      "Respeecher/ukrainian-data2vec-asr": 0.1333,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1167,
+      "Yehor/w2v-xls-r-uk": 0.1167
+    },
+    "all_transcriptions": {
+      "large-v2": "Адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту.",
+      "large-v3": "Адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту.",
+      "Respeecher/ukrainian-data2vec-asr": "адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому доброботу",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту",
+      "Yehor/w2v-xls-r-uk": "адже ці знання допоможуть вам впевнено керувати фінансами та сприятимуть майбутньому добробуту"
+    }
+  },
+  {
+    "id": "sample_004",
+    "audio_file": "sample_004.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Але спершу повторимо матеріал із попереднього уроку.",
+    "normalized_text": "Але спершу повторимо матеріал із попереднього уроку.",
+    "model_scores_wer": {
+      "large-v2": 0.2286,
+      "large-v3": 0.2286,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2286,
+      "Respeecher/ukrainian-data2vec-asr": 0.2286,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2286,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "Але спершу повторимо матеріал із попереднього уроку.",
+      "large-v3": "Але спершу повторимо матеріал із попереднього уроку.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Але спершу повторимо матеріал із попереднього уроку.",
+      "Respeecher/ukrainian-data2vec-asr": "але спершу повторимо матеріал із попереднього уроку",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "але спершу повторимо матеріал із попереднього уроку",
+      "Yehor/w2v-xls-r-uk": "але с першу повторимо матеріал із попереднього уроку"
+    }
+  },
+  {
+    "id": "sample_005",
+    "audio_file": "sample_005.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Отже, що таке фінансове планування?",
+    "normalized_text": "Отже, що таке фінансове планування?",
+    "model_scores_wer": {
+      "large-v2": 0.32,
+      "large-v3": 0.32,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.32,
+      "Respeecher/ukrainian-data2vec-asr": 0.32,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.5333,
+      "Yehor/w2v-xls-r-uk": 0.32
+    },
+    "all_transcriptions": {
+      "large-v2": "Отже, що таке фінансове планування?",
+      "large-v3": "Отже, що таке фінансове планування?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Отже, що таке фінансове планування?",
+      "Respeecher/ukrainian-data2vec-asr": "отже що таке фінансове планування",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "отже що таке фінансе ве планування",
+      "Yehor/w2v-xls-r-uk": "отже що таке фінансове планування"
+    }
+  },
+  {
+    "id": "sample_006",
+    "audio_file": "sample_006.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це процес встановлення фінансових цілей.",
+    "normalized_text": "Це процес встановлення фінансових цілей.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.24,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.24,
+      "Respeecher/ukrainian-data2vec-asr": 0.24,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.24,
+      "Yehor/w2v-xls-r-uk": 0.24
+    },
+    "all_transcriptions": {
+      "large-v2": "Це процес встановлення фінансових цілей.",
+      "large-v3": "Це процес встановлення фінансових цілей.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це процес встановлення фінансових цілей.",
+      "Respeecher/ukrainian-data2vec-asr": "це процес встановлення фінансових цілей",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це процес встановлення фінансових цілей",
+      "Yehor/w2v-xls-r-uk": "це процес встановлення фінансових цілей"
+    }
+  },
+  {
+    "id": "sample_007",
+    "audio_file": "sample_007.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "визначення джерел надходжень витрат і заощаджень",
+    "normalized_text": "визначення джерел надходжень витрат і заощаджень",
+    "model_scores_wer": {
+      "large-v2": 0.2667,
+      "large-v3": 0.3333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2667,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2
+    },
+    "all_transcriptions": {
+      "large-v2": "визначення джерел надходжень, витрат і заощаджень,",
+      "large-v3": "Визначення джерел надходжень, витрат і заощаджень",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "визначення джерел надходжень, витрат і заощаджень,",
+      "Respeecher/ukrainian-data2vec-asr": "визначення джерел надходжень витрат і заощаджень",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "визначення джерел надходжень витрат і заощаджень",
+      "Yehor/w2v-xls-r-uk": "визначення джерел надходжень витрат і заощаджень"
+    }
+  },
+  {
+    "id": "sample_008",
+    "audio_file": "sample_008.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "а також розробка конкретних кроків за для досягнення бажаного фінансового результату",
+    "normalized_text": "а також розробка конкретних кроків за для досягнення бажаного фінансового результату",
+    "model_scores_wer": {
+      "large-v2": 0.18,
+      "large-v3": 0.18,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.18,
+      "Respeecher/ukrainian-data2vec-asr": 0.1636,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1636,
+      "Yehor/w2v-xls-r-uk": 0.1636
+    },
+    "all_transcriptions": {
+      "large-v2": "а також розробка конкретних кроків задля досягнення бажаного фінансового результату.",
+      "large-v3": "а також розробка конкретних кроків задля досягнення бажаного фінансового результату.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "а також розробка конкретних кроків задля досягнення бажаного фінансового результату.",
+      "Respeecher/ukrainian-data2vec-asr": "а також розробка конкретних кроків за для досягнення бажаного фінансового результату",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а також розробка конкретних кроків за для досягнення бажаного фінансового результату",
+      "Yehor/w2v-xls-r-uk": "а також розробка конкретних кроків за для досягнення бажаного фінансового результату"
+    }
+  },
+  {
+    "id": "sample_009",
+    "audio_file": "sample_009.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наступне запитання.",
+    "normalized_text": "Наступне запитання.",
+    "model_scores_wer": {
+      "large-v2": 0.6,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Наступне запитання.",
+      "large-v3": "Наступне запитання.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наступне запитання.",
+      "Respeecher/ukrainian-data2vec-asr": "наступне запитання",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наступне запитання",
+      "Yehor/w2v-xls-r-uk": "наступне запитання"
+    }
+  },
+  {
+    "id": "sample_010",
+    "audio_file": "sample_010.wav",
+    "consensus_model": "anton-l/wav2vec2-large-xlsr-53-ukrainian",
+    "is_tie_break": true,
+    "text": "який зв'язок між фінансовим планом і ухваленням рішень",
+    "normalized_text": "який зв'язок між фінансовим планом і ухваленням рішень",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.225,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.225,
+      "Respeecher/ukrainian-data2vec-asr": 0.25,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.15,
+      "Yehor/w2v-xls-r-uk": 0.15
+    },
+    "all_transcriptions": {
+      "large-v2": "який зв'язок між фінансовим планом і ухваленням рішень.",
+      "large-v3": "Який зв'язок між фінансовим планом і ухваленням рішень?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Який зв'язок між фінансовим планом і ухваленням рішень?",
+      "Respeecher/ukrainian-data2vec-asr": "який звязок між фінансовим планом і ухваленням рішень",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "який зв'язок між фінансовим планом і ухваленням рішень",
+      "Yehor/w2v-xls-r-uk": "який зв'язок між фінансовим планом і ухваленням рішень"
+    }
+  },
+  {
+    "id": "sample_011",
+    "audio_file": "sample_011.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Фінансовий план",
+    "normalized_text": "Фінансовий план",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.4,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.8,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "Фінансовий план",
+      "large-v3": "Фінансовий план",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Фінансовий план.",
+      "Respeecher/ukrainian-data2vec-asr": "фінансовий план",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "фінансовий план",
+      "Yehor/w2v-xls-r-uk": "фінансовий план"
+    }
+  },
+  {
+    "id": "sample_012",
+    "audio_file": "sample_012.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "допомагає обирати обґрунтовані рішення щодо витрат, накопичень і запозичень, адже дає чітке уявлення про ваші доходи, витрати та фінансові цілі.",
+    "normalized_text": "допомагає обирати обґрунтовані рішення щодо витрат, накопичень і запозичень, адже дає чітке уявлення про ваші доходи, витрати та фінансові цілі.",
+    "model_scores_wer": {
+      "large-v2": 0.18,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.18,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.219,
+      "Yehor/w2v-xls-r-uk": 0.219
+    },
+    "all_transcriptions": {
+      "large-v2": "допомагає обирати обґрунтовані рішення щодо витрат, накопичень і запозичень, адже дає чітке уявлення про ваші доходи, витрати та фінансові цілі.",
+      "large-v3": "Допомагає обирати обґрунтовані рішення щодо витрат, накопичень і запозичень, адже дає чітке уявлення про ваші доходи, витрати та фінансові цілі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Допомагає обирати обґрунтовані рішення щодо витрат, накопичень і запозичень, адже дає чітке уявлення про ваші доходи, витрати та фінансові цілі.",
+      "Respeecher/ukrainian-data2vec-asr": "допомагає обирати обґрунтовані рішення щодо витрат накопичень і запозичень  адже дає чітке уявлення про ваші доходи витрати та фінансові цілі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "допомагає обирати обґрунтовані рішення щодо витрат на копичень і запозичень адже дає чітке уявлення про ваші доходи витрати та фінансові цілі",
+      "Yehor/w2v-xls-r-uk": "допомагає обирати обґрунтовані рішення щодо витрат на копичеь і запозичень адже дає чітке уявлення про ваші доходи витрати та фінансові цілі"
+    }
+  },
+  {
+    "id": "sample_013",
+    "audio_file": "sample_013.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Тепер переходимо до нової теми.",
+    "normalized_text": "Тепер переходимо до нової теми.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.24,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.24,
+      "Respeecher/ukrainian-data2vec-asr": 0.24,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.24,
+      "Yehor/w2v-xls-r-uk": 0.24
+    },
+    "all_transcriptions": {
+      "large-v2": "Тепер переходимо до нової теми.",
+      "large-v3": "Тепер переходимо до нової теми.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Тепер переходимо до нової теми.",
+      "Respeecher/ukrainian-data2vec-asr": "тепер переходимо до нової теми",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "тепер переходимо до нової теми",
+      "Yehor/w2v-xls-r-uk": "тепер переходимо до нової теми"
+    }
+  },
+  {
+    "id": "sample_014",
+    "audio_file": "sample_014.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Кожна сім'я",
+    "normalized_text": "Кожна сім'я",
+    "model_scores_wer": {
+      "large-v2": 0.5,
+      "large-v3": 0.5,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.8,
+      "Respeecher/ukrainian-data2vec-asr": 0.8,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.5,
+      "Yehor/w2v-xls-r-uk": 0.5
+    },
+    "all_transcriptions": {
+      "large-v2": "Кожна сім'я",
+      "large-v3": "Кожна сім'я",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Кожна сем'я?",
+      "Respeecher/ukrainian-data2vec-asr": "кожна сімя",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "кожна сім'я",
+      "Yehor/w2v-xls-r-uk": "кожна сім'я"
+    }
+  },
+  {
+    "id": "sample_015",
+    "audio_file": "sample_015.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": false,
+    "text": "живе в умовах економічної реальності де для задоволення базових потреб необхідні різні ресурси з окрема і фінансові",
+    "normalized_text": "живе в умовах економічної реальності де для задоволення базових потреб необхідні різні ресурси з окрема і фінансові",
+    "model_scores_wer": {
+      "large-v2": 0.225,
+      "large-v3": 0.225,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2875,
+      "Respeecher/ukrainian-data2vec-asr": 0.2235,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.25,
+      "Yehor/w2v-xls-r-uk": 0.2588
+    },
+    "all_transcriptions": {
+      "large-v2": "живе в умовах економічної реальності, де для задоволення базових потреб необхідні різні ресурси, зокрема і фінансові.",
+      "large-v3": "живе в умовах економічної реальності, де для задоволення базових потреб необхідні різні ресурси, зокрема і фінансові.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Живе в умовах економічної реальності, де для задоволення базових потреб необхідні різні ресурси, зокрема, і фінансові.",
+      "Respeecher/ukrainian-data2vec-asr": "живе в умовах економічної реальності де для задоволення базових потреб необхідні різні ресурси з окрема і фінансові",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "живе в умовах економічної реальності де для задоволення базових потреб необхідні різні ресурси з окремаї фінансові",
+      "Yehor/w2v-xls-r-uk": "живе в умовах економічної реальності де для задоволення базових потреб необхідні різні ресурси з окрема й фінансові"
+    }
+  },
+  {
+    "id": "sample_016",
+    "audio_file": "sample_016.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "У первісному суспільстві потреби забезпечувалися через працю та обмін товарами, але з розвитком торгівлі та появою грошей економічні процеси стали складнішими.",
+    "normalized_text": "У первісному суспільстві потреби забезпечувалися через працю та обмін товарами, але з розвитком торгівлі та появою грошей економічні процеси стали складнішими.",
+    "model_scores_wer": {
+      "large-v2": 0.1048,
+      "large-v3": 0.1048,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1048,
+      "Respeecher/ukrainian-data2vec-asr": 0.1333,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1333,
+      "Yehor/w2v-xls-r-uk": 0.1238
+    },
+    "all_transcriptions": {
+      "large-v2": "У первісному суспільстві потреби забезпечувалися через працю та обмін товарами, але з розвитком торгівлі та появою грошей економічні процеси стали складнішими.",
+      "large-v3": "У первісному суспільстві потреби забезпечувалися через працю та обмін товарами, але з розвитком торгівлі та появою грошей економічні процеси стали складнішими.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "У первісному суспільстві потреби забезпечувалися через працю та обмін товарами, але з розвитком торгівлі та появою грошей економічні процеси стали складнішими.",
+      "Respeecher/ukrainian-data2vec-asr": "у первісному суспілстві потреби забезпечувалися через працю та обмін товарами але з розвитком торгівлі та появою грошей економічні процеси стали складнішими",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "у первісному суспілстві потреби забезпечувалися через працю та обмін товарами але з розвитком торгівлі та появою грошей економічні процеси стали складнішими",
+      "Yehor/w2v-xls-r-uk": "у первісному суспільстві потреби забезпечувалися через працю та обмін товарами але з розвитком торгівлі та появою грошей економічні процеси стали складнішами"
+    }
+  },
+  {
+    "id": "sample_017",
+    "audio_file": "sample_017.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "У сучасному світі грошові надходження відіграють ключову роль у добробуті родини.",
+    "normalized_text": "У сучасному світі грошові надходження відіграють ключову роль у добробуті родини.",
+    "model_scores_wer": {
+      "large-v2": 0.1091,
+      "large-v3": 0.1091,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1091,
+      "Respeecher/ukrainian-data2vec-asr": 0.1091,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1091,
+      "Yehor/w2v-xls-r-uk": 0.1091
+    },
+    "all_transcriptions": {
+      "large-v2": "У сучасному світі грошові надходження відіграють ключову роль у добробуті родини.",
+      "large-v3": "У сучасному світі грошові надходження відіграють ключову роль у добробуті родини.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "У сучасному світі грошові надходження відіграють ключову роль у добробуті родини.",
+      "Respeecher/ukrainian-data2vec-asr": "у сучасному світі грошові надходження відіграють ключову роль  у добробуті родини",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "у сучасному світі грошові надходження відіграють ключову роль у добробуті родини",
+      "Yehor/w2v-xls-r-uk": "у сучасному світі грошові надходження відіграють ключову роль у добробуті родини"
+    }
+  },
+  {
+    "id": "sample_018",
+    "audio_file": "sample_018.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Надходженнями сім'ї є всі ресурси, які потрапляють до домогосподарства, як у грошовій,",
+    "normalized_text": "Надходженнями сім'ї є всі ресурси, які потрапляють до домогосподарства, як у грошовій,",
+    "model_scores_wer": {
+      "large-v2": 0.2667,
+      "large-v3": 0.2667,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2667,
+      "Respeecher/ukrainian-data2vec-asr": 0.35,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4545,
+      "Yehor/w2v-xls-r-uk": 0.3385
+    },
+    "all_transcriptions": {
+      "large-v2": "Надходженнями сім'ї є всі ресурси, які потрапляють до домогосподарства, як у грошовій,",
+      "large-v3": "Надходженнями сім'ї є всі ресурси, які потрапляють до домогосподарства, як у грошовій,",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Надходженнями сім'ї є всі ресурси, які потрапляють до домогосподарства, як у грошовій,",
+      "Respeecher/ukrainian-data2vec-asr": "надходженнями сімї є всі ресурси які потрапляють до домогосподарства як у грошовій",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "надходженнями сім'ї є всі ресурси які потрапляють до домогосподарства яку грошовій",
+      "Yehor/w2v-xls-r-uk": "надходженнями сім'ї є всі ресурси які потрапляють до домо господарства як у грошовій"
+    }
+  },
+  {
+    "id": "sample_019",
+    "audio_file": "sample_019.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "так і в натуральній формі.",
+    "normalized_text": "так і в натуральній формі.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.32,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.32,
+      "Respeecher/ukrainian-data2vec-asr": 0.24,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.24
+    },
+    "all_transcriptions": {
+      "large-v2": "так і в натуральній формі.",
+      "large-v3": "Так і в натуральній формі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Так і в натуральній формі.",
+      "Respeecher/ukrainian-data2vec-asr": "так і в натуральній формі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "так і в натуреальній формі",
+      "Yehor/w2v-xls-r-uk": "так і в натуральній формі"
+    }
+  },
+  {
+    "id": "sample_020",
+    "audio_file": "sample_020.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Окрім грошей, важливими є і негрошові ресурси.",
+    "normalized_text": "Окрім грошей, важливими є і негрошові ресурси.",
+    "model_scores_wer": {
+      "large-v2": 0.3429,
+      "large-v3": 0.3429,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.3429,
+      "Respeecher/ukrainian-data2vec-asr": 0.5,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4571,
+      "Yehor/w2v-xls-r-uk": 0.3429
+    },
+    "all_transcriptions": {
+      "large-v2": "Окрім грошей, важливими є і негрошові ресурси.",
+      "large-v3": "Окрім грошей, важливими є і негрошові ресурси.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Окрім грошей, важливими є і негрошові ресурси.",
+      "Respeecher/ukrainian-data2vec-asr": "окрім грошей важливими є і не грошові ресурси",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "окрім грошей важливимо є і негрошові ресурси",
+      "Yehor/w2v-xls-r-uk": "окрім грошей важливими є і негрошові ресурси"
+    }
+  },
+  {
+    "id": "sample_021",
+    "audio_file": "sample_021.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "продукти речі та послуги які родина може отримати сама або в обмін на свою працю",
+    "normalized_text": "продукти речі та послуги які родина може отримати сама або в обмін на свою працю",
+    "model_scores_wer": {
+      "large-v2": 0.1333,
+      "large-v3": 0.1333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1467,
+      "Respeecher/ukrainian-data2vec-asr": 0.12,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.12,
+      "Yehor/w2v-xls-r-uk": 0.12
+    },
+    "all_transcriptions": {
+      "large-v2": "продукти, речі та послуги, які родина може отримати сама або в обмін на свою працю.",
+      "large-v3": "продукти, речі та послуги, які родина може отримати сама або в обмін на свою працю.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Продукти, речі та послуги, які родина може отримати сама або в обмін на свою працю.",
+      "Respeecher/ukrainian-data2vec-asr": "продукти речі та послуги які родина може отримати сама або в обмін на свою працю",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "продукти речі та послуги які родина може отримати сама або в обмін на свою працю",
+      "Yehor/w2v-xls-r-uk": "продукти речі та послуги які родина може отримати сама або в обмін на свою працю"
+    }
+  },
+  {
+    "id": "sample_022",
+    "audio_file": "sample_022.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наприклад, урожай з городу чи послуги, надані сусідам.",
+    "normalized_text": "Наприклад, урожай з городу чи послуги, надані сусідам.",
+    "model_scores_wer": {
+      "large-v2": 0.325,
+      "large-v3": 0.325,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.325,
+      "Respeecher/ukrainian-data2vec-asr": 0.325,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4857,
+      "Yehor/w2v-xls-r-uk": 0.4857
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад, урожай з городу чи послуги, надані сусідам.",
+      "large-v3": "Наприклад, урожай з городу чи послуги, надані сусідам.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад, урожай з городу чи послуги, надані сусідам.",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад урожай з городу чи послуги надані сусідам",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наприклад урожай згороду чи послуги надані сусідам",
+      "Yehor/w2v-xls-r-uk": "наприклад урожай згороду чи послуги надані сусідам"
+    }
+  },
+  {
+    "id": "sample_023",
+    "audio_file": "sample_023.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Ці надходження можна класифікувати за різними ознаками.",
+    "normalized_text": "Ці надходження можна класифікувати за різними ознаками.",
+    "model_scores_wer": {
+      "large-v2": 0.1714,
+      "large-v3": 0.1714,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1714,
+      "Respeecher/ukrainian-data2vec-asr": 0.1714,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1714,
+      "Yehor/w2v-xls-r-uk": 0.1714
+    },
+    "all_transcriptions": {
+      "large-v2": "Ці надходження можна класифікувати за різними ознаками.",
+      "large-v3": "Ці надходження можна класифікувати за різними ознаками.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Ці надходження можна класифікувати за різними ознаками.",
+      "Respeecher/ukrainian-data2vec-asr": "ці надходження можна класифікувати за різними ознаками",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "ці надходження можна класифікувати за різними ознаками",
+      "Yehor/w2v-xls-r-uk": "ці надходження можна класифікувати за різними ознаками"
+    }
+  },
+  {
+    "id": "sample_024",
+    "audio_file": "sample_024.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наприклад, за способом отримання вони поділяються на трудові і нетрудові.",
+    "normalized_text": "Наприклад, за способом отримання вони поділяються на трудові і нетрудові.",
+    "model_scores_wer": {
+      "large-v2": 0.14,
+      "large-v3": 0.14,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.14,
+      "Respeecher/ukrainian-data2vec-asr": 0.2364,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.16,
+      "Yehor/w2v-xls-r-uk": 0.16
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад, за способом отримання вони поділяються на трудові і нетрудові.",
+      "large-v3": "Наприклад, за способом отримання вони поділяються на трудові і нетрудові.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад, за способом отримання вони поділяються на трудові і нетрудові.",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад за способом отримання вони поділяються на трудові і не трудові",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наприклад за способом отримання вони поділяються на трудові і нетрудові",
+      "Yehor/w2v-xls-r-uk": "наприклад за способом отримання вони поділяються на трудові і нетрудові"
+    }
+  },
+  {
+    "id": "sample_025",
+    "audio_file": "sample_025.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Трудові – це ті, які отримані завдяки вашій праці.",
+    "normalized_text": "Трудові – це ті, які отримані завдяки вашій праці.",
+    "model_scores_wer": {
+      "large-v2": 0.2667,
+      "large-v3": 0.2667,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2667,
+      "Respeecher/ukrainian-data2vec-asr": 0.3,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "Трудові – це ті, які отримані завдяки вашій праці.",
+      "large-v3": "Трудові – це ті, які отримані завдяки вашій праці.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Трудові – це ті, які отримані завдяки вашій праці.",
+      "Respeecher/ukrainian-data2vec-asr": "трудові це ті які отримані завдяки вашій праці",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "трудові це ті які отримані завдяки вашій праці",
+      "Yehor/w2v-xls-r-uk": "трудові це ті які отримані завдяки вашій праці"
+    }
+  },
+  {
+    "id": "sample_026",
+    "audio_file": "sample_026.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "заробітна плата",
+    "normalized_text": "заробітна плата",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.5,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.9,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "заробітна плата",
+      "large-v3": "Заробітна плата",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Заробітна плата.",
+      "Respeecher/ukrainian-data2vec-asr": "заробітна плата",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "заробітна плата",
+      "Yehor/w2v-xls-r-uk": "зеробітна плата"
+    }
+  },
+  {
+    "id": "sample_027",
+    "audio_file": "sample_027.wav",
+    "consensus_model": "Yehor/w2v-xls-r-uk",
+    "is_tie_break": false,
+    "text": "премії доходи фрилансерів чи підприємців прибутки від підсобного господарства",
+    "normalized_text": "премії доходи фрилансерів чи підприємців прибутки від підсобного господарства",
+    "model_scores_wer": {
+      "large-v2": 0.3111,
+      "large-v3": 0.2889,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2889,
+      "Respeecher/ukrainian-data2vec-asr": 0.4222,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3333,
+      "Yehor/w2v-xls-r-uk": 0.2667
+    },
+    "all_transcriptions": {
+      "large-v2": "премії, доходи фрилансерів чи підприємців, прибутки від підсобного господарства.",
+      "large-v3": "Премії, доходи фрилансерів чи підприємців, прибутки від підсобного господарства.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Премії, доходи фрилансерів чи підприємців, прибутки від підсобного господарства.",
+      "Respeecher/ukrainian-data2vec-asr": "премії доходи фреланцерів чи підприємців прибутки від підсодного господарства",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "премії доходи фриланцарів чи підприємців прибутки від підсобного господарства",
+      "Yehor/w2v-xls-r-uk": "премії доходи фрилансерів чи підприємців прибутки від підсобного господарства"
+    }
+  },
+  {
+    "id": "sample_028",
+    "audio_file": "sample_028.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "а ось",
+    "normalized_text": "а ось",
+    "model_scores_wer": {
+      "large-v2": 0.7,
+      "large-v3": 0.8,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "А ось?",
+      "large-v3": "А ось.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "А ось?",
+      "Respeecher/ukrainian-data2vec-asr": "а ось",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а ось",
+      "Yehor/w2v-xls-r-uk": "а ось"
+    }
+  },
+  {
+    "id": "sample_029",
+    "audio_file": "sample_029.wav",
+    "consensus_model": "anton-l/wav2vec2-large-xlsr-53-ukrainian",
+    "is_tie_break": true,
+    "text": "не трудові надходження",
+    "normalized_text": "не трудові надходження",
+    "model_scores_wer": {
+      "large-v2": 1.1,
+      "large-v3": 0.7,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.7,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "нетрудові надходження.",
+      "large-v3": "Нетрудові надходження",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Нетрудові надходження",
+      "Respeecher/ukrainian-data2vec-asr": "нетрудові надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "не трудові надходження",
+      "Yehor/w2v-xls-r-uk": "не трудові надходження"
+    }
+  },
+  {
+    "id": "sample_030",
+    "audio_file": "sample_030.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це ті, що одержані без активної праці, наприклад, рентні доходи, соціальні виплати, спадщина або подарунки.",
+    "normalized_text": "Це ті, що одержані без активної праці, наприклад, рентні доходи, соціальні виплати, спадщина або подарунки.",
+    "model_scores_wer": {
+      "large-v2": 0.32,
+      "large-v3": 0.32,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.32,
+      "Respeecher/ukrainian-data2vec-asr": 0.3733,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4933,
+      "Yehor/w2v-xls-r-uk": 0.44
+    },
+    "all_transcriptions": {
+      "large-v2": "Це ті, що одержані без активної праці, наприклад, рентні доходи, соціальні виплати, спадщина або подарунки.",
+      "large-v3": "Це ті, що одержані без активної праці, наприклад, рентні доходи, соціальні виплати, спадщина або подарунки.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це ті, що одержані без активної праці, наприклад, рентні доходи, соціальні виплати, спадщина або подарунки.",
+      "Respeecher/ukrainian-data2vec-asr": "це ті що одержані без активної праці наприклад рентні доходи соціальні виплати спадщина або подарунки",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це ті що одержані безактивної праці на приклад рентні доходи соціальні виплати спадщина або подарунки",
+      "Yehor/w2v-xls-r-uk": "це ті що одержані без активної праці наприклд ренні доходи соціальні вилат спадщина або подарунки"
+    }
+  },
+  {
+    "id": "sample_031",
+    "audio_file": "sample_031.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Також надходження можна поділити за формою на грошові та натуральні.",
+    "normalized_text": "Також надходження можна поділити за формою на грошові та натуральні.",
+    "model_scores_wer": {
+      "large-v2": 0.16,
+      "large-v3": 0.16,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.16,
+      "Respeecher/ukrainian-data2vec-asr": 0.16,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3556,
+      "Yehor/w2v-xls-r-uk": 0.16
+    },
+    "all_transcriptions": {
+      "large-v2": "Також надходження можна поділити за формою на грошові та натуральні.",
+      "large-v3": "Також надходження можна поділити за формою на грошові та натуральні.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Також надходження можна поділити за формою на грошові та натуральні.",
+      "Respeecher/ukrainian-data2vec-asr": "також надходження можна поділити за формою на грошові та натуральні",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "також надходження можна поділити заформою на грошові та натуральні",
+      "Yehor/w2v-xls-r-uk": "також надходження можна поділити за формою на грошові та натуральні"
+    }
+  },
+  {
+    "id": "sample_032",
+    "audio_file": "sample_032.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Грошові – це, звісно, заробітна плата, стипендії, проценти за депозитами.",
+    "normalized_text": "Грошові – це, звісно, заробітна плата, стипендії, проценти за депозитами.",
+    "model_scores_wer": {
+      "large-v2": 0.44,
+      "large-v3": 0.44,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.44,
+      "Respeecher/ukrainian-data2vec-asr": 0.6222,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.5111,
+      "Yehor/w2v-xls-r-uk": 0.5111
+    },
+    "all_transcriptions": {
+      "large-v2": "Грошові – це, звісно, заробітна плата, стипендії, проценти за депозитами.",
+      "large-v3": "Грошові – це, звісно, заробітна плата, стипендії, проценти за депозитами.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Грошові – це, звісно, заробітна плата, стипендії, проценти за депозитами.",
+      "Respeecher/ukrainian-data2vec-asr": "грошові це звісно заробітна плата степендії процентти за депозитами",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "грошові це звісно заробітна плата стипендії проценти за депозитами",
+      "Yehor/w2v-xls-r-uk": "грошові це звісно заробітна плата стипендії проценти за депозитами"
+    }
+  },
+  {
+    "id": "sample_033",
+    "audio_file": "sample_033.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Натуральні.",
+    "normalized_text": "Натуральні.",
+    "model_scores_wer": {
+      "large-v2": 0.6,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Натуральні.",
+      "large-v3": "Натуральні.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Натуральні.",
+      "Respeecher/ukrainian-data2vec-asr": "натуральні",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "натуральні",
+      "Yehor/w2v-xls-r-uk": "натуральні"
+    }
+  },
+  {
+    "id": "sample_034",
+    "audio_file": "sample_034.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це те, що ви отримуєте у вигляді товарів чи послуг, наприклад, урожай із городу чи одяг, виготовлений самостійно.",
+    "normalized_text": "Це те, що ви отримуєте у вигляді товарів чи послуг, наприклад, урожай із городу чи одяг, виготовлений самостійно.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2222,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2111,
+      "Yehor/w2v-xls-r-uk": 0.2111
+    },
+    "all_transcriptions": {
+      "large-v2": "Це те, що ви отримуєте у вигляді товарів чи послуг, наприклад, урожай із городу чи одяг, виготовлений самостійно.",
+      "large-v3": "Це те, що ви отримуєте у вигляді товарів чи послуг, наприклад, урожай із городу чи одяг, виготовлений самостійно.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це те, що ви отримуєте у вигляді товарів чи послуг, наприклад, урожай із городу чи одяг, виготовлений самостійно.",
+      "Respeecher/ukrainian-data2vec-asr": "це те що ви отримуєте у вигляді товарів чи послуг наприклад урожай із городу чи одяг виготовлений самостійно",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це те що ви отримуєте у вигляді товарів чи послух наприклад урожай із городу чи одяг виготовлений самостійно",
+      "Yehor/w2v-xls-r-uk": "це те що ви отримуєте у вигляді товарів чи послух наприклад урожай із городу чи одяг виготовлений самостійно"
+    }
+  },
+  {
+    "id": "sample_035",
+    "audio_file": "sample_035.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Також можна поділити доходи за джерелом надходження.",
+    "normalized_text": "Також можна поділити доходи за джерелом надходження.",
+    "model_scores_wer": {
+      "large-v2": 0.1714,
+      "large-v3": 0.1714,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1714,
+      "Respeecher/ukrainian-data2vec-asr": 0.1714,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1714,
+      "Yehor/w2v-xls-r-uk": 0.1714
+    },
+    "all_transcriptions": {
+      "large-v2": "Також можна поділити доходи за джерелом надходження.",
+      "large-v3": "Також можна поділити доходи за джерелом надходження.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Також можна поділити доходи за джерелом надходження.",
+      "Respeecher/ukrainian-data2vec-asr": "також можна поділити доходи за джерелом надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "також можна поділити доходи за джерелом надходження",
+      "Yehor/w2v-xls-r-uk": "також можна поділити доходи за джерелом надходження"
+    }
+  },
+  {
+    "id": "sample_036",
+    "audio_file": "sample_036.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "державні приватні та власні",
+    "normalized_text": "державні приватні та власні",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.35,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.35,
+      "Respeecher/ukrainian-data2vec-asr": 0.3,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "державні, приватні та власні.",
+      "large-v3": "Державні, приватні та власні.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Державні, приватні та власні.",
+      "Respeecher/ukrainian-data2vec-asr": "державні приватні та власні",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "державні приватні та власні",
+      "Yehor/w2v-xls-r-uk": "державні приватні та власні"
+    }
+  },
+  {
+    "id": "sample_037",
+    "audio_file": "sample_037.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Особливу увагу варто приділити запозиченим коштам.",
+    "normalized_text": "Особливу увагу варто приділити запозиченим коштам.",
+    "model_scores_wer": {
+      "large-v2": 0.2667,
+      "large-v3": 0.4571,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2667,
+      "Respeecher/ukrainian-data2vec-asr": 0.2667,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2667,
+      "Yehor/w2v-xls-r-uk": 0.2667
+    },
+    "all_transcriptions": {
+      "large-v2": "Особливу увагу варто приділити запозиченим коштам.",
+      "large-v3": "Особливу увагу варто приділити за позиченим коштам.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Особливу увагу варто приділити запозиченим коштам.",
+      "Respeecher/ukrainian-data2vec-asr": "особливу увагу варто приділити запозиченим коштам",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "особливу увагу варто приділити запозиченим коштам",
+      "Yehor/w2v-xls-r-uk": "особливу увагу варто приділити запозиченим коштам"
+    }
+  },
+  {
+    "id": "sample_038",
+    "audio_file": "sample_038.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Вони можуть підвищити рівень ваших поточних надходжень, але це тимчасові ресурси, які потрібно буде повернути.",
+    "normalized_text": "Вони можуть підвищити рівень ваших поточних надходжень, але це тимчасові ресурси, які потрібно буде повернути.",
+    "model_scores_wer": {
+      "large-v2": 0.2267,
+      "large-v3": 0.2267,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2267,
+      "Respeecher/ukrainian-data2vec-asr": 0.2625,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2625,
+      "Yehor/w2v-xls-r-uk": 0.28
+    },
+    "all_transcriptions": {
+      "large-v2": "Вони можуть підвищити рівень ваших поточних надходжень, але це тимчасові ресурси, які потрібно буде повернути.",
+      "large-v3": "Вони можуть підвищити рівень ваших поточних надходжень, але це тимчасові ресурси, які потрібно буде повернути.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Вони можуть підвищити рівень ваших поточних надходжень, але це тимчасові ресурси, які потрібно буде повернути.",
+      "Respeecher/ukrainian-data2vec-asr": "вони можуть підвищити рівень ваших поточних надходжень  але це тим часові ресурси які потрібно буде повернути",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "вони можуть підвищити рівень ваших поточних надходжень але це тим часові ресурси які потрібно буде повернути",
+      "Yehor/w2v-xls-r-uk": "вони можуть підвичити рівень ваших поточних надходжень але це тимчасові ресурси які потрібно буде повернути"
+    }
+  },
+  {
+    "id": "sample_039",
+    "audio_file": "sample_039.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "а зараз",
+    "normalized_text": "а зараз",
+    "model_scores_wer": {
+      "large-v2": 0.8,
+      "large-v3": 0.7,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "А зараз...",
+      "large-v3": "А зараз?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "А зараз?",
+      "Respeecher/ukrainian-data2vec-asr": "а зараз",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а зараз",
+      "Yehor/w2v-xls-r-uk": "а зараз"
+    }
+  },
+  {
+    "id": "sample_040",
+    "audio_file": "sample_040.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Трохи практики.",
+    "normalized_text": "Трохи практики.",
+    "model_scores_wer": {
+      "large-v2": 0.6,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Трохи практики.",
+      "large-v3": "Трохи практики.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Трохи практики.",
+      "Respeecher/ukrainian-data2vec-asr": "трохи практики",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "трохи практики",
+      "Yehor/w2v-xls-r-uk": "трохи практики"
+    }
+  },
+  {
+    "id": "sample_041",
+    "audio_file": "sample_041.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Поміркуйте, які форми можуть мати надходження.",
+    "normalized_text": "Поміркуйте, які форми можуть мати надходження.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2667,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2333,
+      "Yehor/w2v-xls-r-uk": 0.2333
+    },
+    "all_transcriptions": {
+      "large-v2": "Поміркуйте, які форми можуть мати надходження.",
+      "large-v3": "Поміркуйте, які форми можуть мати надходження.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Поміркуйте, які форми можуть мати надходження.",
+      "Respeecher/ukrainian-data2vec-asr": "оміркуйте які форми можуть мати надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "поміркуйте які форми можуть мати надходження",
+      "Yehor/w2v-xls-r-uk": "поміркуйте які форми можуть мати надходження"
+    }
+  },
+  {
+    "id": "sample_042",
+    "audio_file": "sample_042.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "надходження можуть бути грошові.",
+    "normalized_text": "надходження можуть бути грошові.",
+    "model_scores_wer": {
+      "large-v2": 0.25,
+      "large-v3": 0.35,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.35,
+      "Respeecher/ukrainian-data2vec-asr": 0.25,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.25,
+      "Yehor/w2v-xls-r-uk": 0.25
+    },
+    "all_transcriptions": {
+      "large-v2": "надходження можуть бути грошові.",
+      "large-v3": "Надходження можуть бути грошові.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Надходження можуть бути грошові.",
+      "Respeecher/ukrainian-data2vec-asr": "надходження можуть бути грошові",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "надходження можуть бути грошові",
+      "Yehor/w2v-xls-r-uk": "надходження можуть бути грошові"
+    }
+  },
+  {
+    "id": "sample_043",
+    "audio_file": "sample_043.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "Наприклад,",
+    "normalized_text": "Наприклад,",
+    "model_scores_wer": {
+      "large-v2": 1.2,
+      "large-v3": 1.0,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 1.0,
+      "Respeecher/ukrainian-data2vec-asr": 1.0,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 1.0,
+      "Yehor/w2v-xls-r-uk": 1.0
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад...",
+      "large-v3": "Наприклад,",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад,",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "на приклад",
+      "Yehor/w2v-xls-r-uk": "наприклад"
+    }
+  },
+  {
+    "id": "sample_044",
+    "audio_file": "sample_044.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "заробітна плата, пенсія, стипендія або проценти на депозитах.",
+    "normalized_text": "заробітна плата, пенсія, стипендія або проценти на депозитах.",
+    "model_scores_wer": {
+      "large-v2": 0.3,
+      "large-v3": 0.35,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.35,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "заробітна плата, пенсія, стипендія або проценти на депозитах.",
+      "large-v3": "Заробітна плата, пенсія, стипендія або проценти на депозитах.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Заробітна плата, пенсія, стипендія або проценти на депозитах.",
+      "Respeecher/ukrainian-data2vec-asr": "заробітна плата пенсія степендія або проценти на депозитах",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "заробітна плата пенсія стипендія або проценти на депозитах",
+      "Yehor/w2v-xls-r-uk": "заробітна плата пенсія стипендія або проценти на депозитах"
+    }
+  },
+  {
+    "id": "sample_045",
+    "audio_file": "sample_045.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "або натуральні.",
+    "normalized_text": "або натуральні.",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.8,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.4,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "або натуральні.",
+      "large-v3": "Або натуральні.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "або натуральні.",
+      "Respeecher/ukrainian-data2vec-asr": "або натуральні",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "або натуральні",
+      "Yehor/w2v-xls-r-uk": "або натуральні"
+    }
+  },
+  {
+    "id": "sample_046",
+    "audio_file": "sample_046.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це ресурси, які ви отримуєте не у вигляді грошей, а у вигляді товарів чи послуг.",
+    "normalized_text": "Це ресурси, які ви отримуєте не у вигляді грошей, а у вигляді товарів чи послуг.",
+    "model_scores_wer": {
+      "large-v2": 0.16,
+      "large-v3": 0.16,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.16,
+      "Respeecher/ukrainian-data2vec-asr": 0.1867,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1867,
+      "Yehor/w2v-xls-r-uk": 0.1867
+    },
+    "all_transcriptions": {
+      "large-v2": "Це ресурси, які ви отримуєте не у вигляді грошей, а у вигляді товарів чи послуг.",
+      "large-v3": "Це ресурси, які ви отримуєте не у вигляді грошей, а у вигляді товарів чи послуг.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це ресурси, які ви отримуєте не у вигляді грошей, а у вигляді товарів чи послуг.",
+      "Respeecher/ukrainian-data2vec-asr": "це ресурси які ви отримуєте не у вигляді грошей а у вигляді товарів чи послуг",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це ресурси які ви отримуєте не у вигляді грошей а у вигляді товарів чи послух",
+      "Yehor/w2v-xls-r-uk": "це ресурси які ви отримуєте не у вигляді грошей а у вигляді товарів чи послох"
+    }
+  },
+  {
+    "id": "sample_047",
+    "audio_file": "sample_047.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "Наприклад,",
+    "normalized_text": "Наприклад,",
+    "model_scores_wer": {
+      "large-v2": 1.2,
+      "large-v3": 1.0,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 1.0,
+      "Respeecher/ukrainian-data2vec-asr": 1.0,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 1.0,
+      "Yehor/w2v-xls-r-uk": 1.0
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад...",
+      "large-v3": "Наприклад,",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад,",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "на приклад",
+      "Yehor/w2v-xls-r-uk": "наприклад"
+    }
+  },
+  {
+    "id": "sample_048",
+    "audio_file": "sample_048.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": false,
+    "text": "урожай із власного городу чи одяг, який ви виготовили самостійно або отримали від родичів.",
+    "normalized_text": "урожай із власного городу чи одяг, який ви виготовили самостійно або отримали від родичів.",
+    "model_scores_wer": {
+      "large-v2": 0.1857,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2143,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3077,
+      "Yehor/w2v-xls-r-uk": 0.3143
+    },
+    "all_transcriptions": {
+      "large-v2": "урожай із власного городу чи одяг, який ви виготовили самостійно або отримали від родичів.",
+      "large-v3": "Урожай із власного городу чи одяг, який ви виготовили самостійно або отримали від родичів.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Урожай із власного городу чи одяг, який ви виготовили самостійно або отримали від родичів.",
+      "Respeecher/ukrainian-data2vec-asr": "урожай із власного городу чи одяг який ви виготовили самостійно або отримали від родичів",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "урожай із власного городу чи одяг який ви виготовали самостійно або отримали відродичів",
+      "Yehor/w2v-xls-r-uk": "у рожей із власного городу чи одяг який ви виготовили самостійно або отримали відродичів"
+    }
+  },
+  {
+    "id": "sample_049",
+    "audio_file": "sample_049.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Як ви гадаєте, чому запозичення не вважаються повноцінними доходами?",
+    "normalized_text": "Як ви гадаєте, чому запозичення не вважаються повноцінними доходами?",
+    "model_scores_wer": {
+      "large-v2": 0.2222,
+      "large-v3": 0.2222,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2222,
+      "Respeecher/ukrainian-data2vec-asr": 0.2444,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2444,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "Як ви гадаєте, чому запозичення не вважаються повноцінними доходами?",
+      "large-v3": "Як ви гадаєте, чому запозичення не вважаються повноцінними доходами?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Як ви гадаєте, чому запозичення не вважаються повноцінними доходами?",
+      "Respeecher/ukrainian-data2vec-asr": "як ви гадаєте чому запозичення не вважаються повноцінними доходами",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "як ви гадаєте чому запозичення не вважаються повноцінними доходами",
+      "Yehor/w2v-xls-r-uk": "як вигадаєте чому запозичення не вважаються повноцінними доходами"
+    }
+  },
+  {
+    "id": "sample_050",
+    "audio_file": "sample_050.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "запозичення не вважаються повноцінними доходами оскільки вони мають тимчасовий характер і підлягають поверненню",
+    "normalized_text": "запозичення не вважаються повноцінними доходами оскільки вони мають тимчасовий характер і підлягають поверненню",
+    "model_scores_wer": {
+      "large-v2": 0.2571,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.1846,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2857,
+      "Yehor/w2v-xls-r-uk": 0.1846
+    },
+    "all_transcriptions": {
+      "large-v2": "За позичення не вважаються повноцінними доходами, оскільки вони мають тимчасовий характер і підлягають поверненню.",
+      "large-v3": "Запозичення не вважаються повноцінними доходами, оскільки вони мають тимчасовий характер і підлягають поверненню.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Запозичення не вважаються повноцінними доходами, оскільки вони мають тимчасовий характер і підлягають поверненню.",
+      "Respeecher/ukrainian-data2vec-asr": "запозичення не вважаються повноцінними доходами оскільки вони мають тимчасовий характер і підлягають поверненню",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "запозичення не вважаються повноцінними доходами оскільки вони мають тим часовий характер і підлягають поверненню",
+      "Yehor/w2v-xls-r-uk": "запозичення не вважаються повноцінними доходами оскільки вони мають тимчасовий характер і підлягають поверненню"
+    }
+  },
+  {
+    "id": "sample_051",
+    "audio_file": "sample_051.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Розглянемо тепер детальніше характеристики окремих видів надходжень.",
+    "normalized_text": "Розглянемо тепер детальніше характеристики окремих видів надходжень.",
+    "model_scores_wer": {
+      "large-v2": 0.1714,
+      "large-v3": 0.1714,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1714,
+      "Respeecher/ukrainian-data2vec-asr": 0.1714,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1714,
+      "Yehor/w2v-xls-r-uk": 0.1714
+    },
+    "all_transcriptions": {
+      "large-v2": "Розглянемо тепер детальніше характеристики окремих видів надходжень.",
+      "large-v3": "Розглянемо тепер детальніше характеристики окремих видів надходжень.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Розглянемо тепер детальніше характеристики окремих видів надходжень.",
+      "Respeecher/ukrainian-data2vec-asr": "розглянемо тепер детальніше характеристики окремих видів надходжень",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "розглянемо тепер детальніше характеристики окремих видів надходжень",
+      "Yehor/w2v-xls-r-uk": "розглянемо тепер детальніше характеристики окремих видів надходжень"
+    }
+  },
+  {
+    "id": "sample_052",
+    "audio_file": "sample_052.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "трудові надходження",
+    "normalized_text": "трудові надходження",
+    "model_scores_wer": {
+      "large-v2": 0.8,
+      "large-v3": 0.7,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Трудові надходження.",
+      "large-v3": "Трудові надходження?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Трудові надходження?",
+      "Respeecher/ukrainian-data2vec-asr": "трудові надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "трудові надходження",
+      "Yehor/w2v-xls-r-uk": "трудові надходження"
+    }
+  },
+  {
+    "id": "sample_053",
+    "audio_file": "sample_053.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Основне джерело доходу для більшості сімей.",
+    "normalized_text": "Основне джерело доходу для більшості сімей.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2
+    },
+    "all_transcriptions": {
+      "large-v2": "Основне джерело доходу для більшості сімей.",
+      "large-v3": "Основне джерело доходу для більшості сімей.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Основне джерело доходу для більшості сімей.",
+      "Respeecher/ukrainian-data2vec-asr": "основне джерело доходу для більшості сімей",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "основне джерело доходу для більшості сімей",
+      "Yehor/w2v-xls-r-uk": "основне джерело доходу для більшості сімей"
+    }
+  },
+  {
+    "id": "sample_054",
+    "audio_file": "sample_054.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": false,
+    "text": "Це кошти, отримані від трудової діяльності, як от заробітна плата, гонорари, доходи підприємців, фрилансерів чи виручка від особистого господарства.",
+    "normalized_text": "Це кошти, отримані від трудової діяльності, як от заробітна плата, гонорари, доходи підприємців, фрилансерів чи виручка від особистого господарства.",
+    "model_scores_wer": {
+      "large-v2": 0.3263,
+      "large-v3": 0.3778,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.3778,
+      "Respeecher/ukrainian-data2vec-asr": 0.3789,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4737,
+      "Yehor/w2v-xls-r-uk": 0.3789
+    },
+    "all_transcriptions": {
+      "large-v2": "Це кошти, отримані від трудової діяльності, як от заробітна плата, гонорари, доходи підприємців, фрилансерів чи виручка від особистого господарства.",
+      "large-v3": "Це кошти, отримані від трудової діяльності, як-от заробітна плата, гонорари, доходи підприємців, фрилансерів чи виручка від особистого господарства.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це кошти, отримані від трудової діяльності, як-от заробітна плата, гонорари, доходи підприємців, фрилансерів чи виручка від особистого господарства.",
+      "Respeecher/ukrainian-data2vec-asr": "це кошти отримані від трудової діяльності як от заробітна плата гонорари доходи підприємців фриланцерів чи виручка від особистого господарсттва",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це кошти отриманні від трудової діяльності як уд заробітна плата гонорари доходить підприємців фриланцарів чи виручка від особистого господарства",
+      "Yehor/w2v-xls-r-uk": "це кошти отримані від трудової діяльності як от заробітна плата гонорари доходи підприємців фрилансерів чи виручка від особистогго господарства"
+    }
+  },
+  {
+    "id": "sample_055",
+    "audio_file": "sample_055.wav",
+    "consensus_model": "anton-l/wav2vec2-large-xlsr-53-ukrainian",
+    "is_tie_break": true,
+    "text": "не трудові надходження",
+    "normalized_text": "не трудові надходження",
+    "model_scores_wer": {
+      "large-v2": 1.1,
+      "large-v3": 0.7,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.7,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "нетрудові надходження.",
+      "large-v3": "Нетрудові надходження",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Нетрудові надходження",
+      "Respeecher/ukrainian-data2vec-asr": "нетрудові надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "не трудові надходження",
+      "Yehor/w2v-xls-r-uk": "не трудові надходження"
+    }
+  },
+  {
+    "id": "sample_056",
+    "audio_file": "sample_056.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це доходи, що одержують без участі в трудовому процесі.",
+    "normalized_text": "Це доходи, що одержують без участі в трудовому процесі.",
+    "model_scores_wer": {
+      "large-v2": 0.2444,
+      "large-v3": 0.2444,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2444,
+      "Respeecher/ukrainian-data2vec-asr": 0.2444,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.475,
+      "Yehor/w2v-xls-r-uk": 0.2444
+    },
+    "all_transcriptions": {
+      "large-v2": "Це доходи, що одержують без участі в трудовому процесі.",
+      "large-v3": "Це доходи, що одержують без участі в трудовому процесі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це доходи, що одержують без участі в трудовому процесі.",
+      "Respeecher/ukrainian-data2vec-asr": "це доходи що одержують без участі в трудовому процесі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це доходи що одержують безучасті в трудовому процесі",
+      "Yehor/w2v-xls-r-uk": "це доходи що одержують без участі в трудовому процесі"
+    }
+  },
+  {
+    "id": "sample_057",
+    "audio_file": "sample_057.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "До них належать доходи від власності, наприклад, проценти за депозитами, дивіденди, орендна плата за нерухомість.",
+    "normalized_text": "До них належать доходи від власності, наприклад, проценти за депозитами, дивіденди, орендна плата за нерухомість.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.24,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.24,
+      "Respeecher/ukrainian-data2vec-asr": 0.2667,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2533,
+      "Yehor/w2v-xls-r-uk": 0.2533
+    },
+    "all_transcriptions": {
+      "large-v2": "До них належать доходи від власності, наприклад, проценти за депозитами, дивіденди, орендна плата за нерухомість.",
+      "large-v3": "До них належать доходи від власності, наприклад, проценти за депозитами, дивіденди, орендна плата за нерухомість.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "До них належать доходи від власності, наприклад, проценти за депозитами, дивіденди, орендна плата за нерухомість.",
+      "Respeecher/ukrainian-data2vec-asr": "до них належать доходи від власності наприклад проценти за депозитами девідентди орендна плата за нерухомість",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "до них належать доходи від власності наприклад проценти за депозитами дивіденди орендна плата за нерухомість",
+      "Yehor/w2v-xls-r-uk": "до них належать доходи від власності наприклад проценти за депозитами дивіденди орендна плата за нерухомість"
+    }
+  },
+  {
+    "id": "sample_058",
+    "audio_file": "sample_058.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "соціальні виплати",
+    "normalized_text": "соціальні виплати",
+    "model_scores_wer": {
+      "large-v2": 0.7,
+      "large-v3": 0.5,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.5,
+      "Respeecher/ukrainian-data2vec-asr": 0.3,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "соціальні виплати.",
+      "large-v3": "Соціальні виплати",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Соціальні виплати",
+      "Respeecher/ukrainian-data2vec-asr": "соціальні виплати",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "соціальні виплати",
+      "Yehor/w2v-xls-r-uk": "соціальні виплати"
+    }
+  },
+  {
+    "id": "sample_059",
+    "audio_file": "sample_059.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": false,
+    "text": "допомоги від держави, зокрема пенсії, стипендії, субсидії, допомога при народженні дитини та підтримка малозабезпечених родин, які є стабільним джерелом доходу.",
+    "normalized_text": "допомоги від держави, зокрема пенсії, стипендії, субсидії, допомога при народженні дитини та підтримка малозабезпечених родин, які є стабільним джерелом доходу.",
+    "model_scores_wer": {
+      "large-v2": 0.31,
+      "large-v3": 0.32,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.32,
+      "Respeecher/ukrainian-data2vec-asr": 0.45,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4737,
+      "Yehor/w2v-xls-r-uk": 0.4273
+    },
+    "all_transcriptions": {
+      "large-v2": "допомоги від держави, зокрема пенсії, стипендії, субсидії, допомога при народженні дитини та підтримка малозабезпечених родин, які є стабільним джерелом доходу.",
+      "large-v3": "Допомоги від держави, зокрема пенсії, стипендії, субсидії, допомога при народженні дитини та підтримка малозабезпечених родин, які є стабільним джерелом доходу.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Допомоги від держави, зокрема пенсії, стипендії, субсидії, допомога при народженні дитини та підтримка малозабезпечених родин, які є стабільним джерелом доходу.",
+      "Respeecher/ukrainian-data2vec-asr": "допомогаи від держави з окрема пенції степендії супсидіїдопомога при народженні дитини та підтримка малозабезечених родин які є стабільним джерелом доходу",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "допомоги від держави з окремапенсії стипендії супсидії допомога принароджені дитини та підтримка малозабезпечених родин які є стабільним джерелом доходу",
+      "Yehor/w2v-xls-r-uk": "допомоги від держави з окрема пенсії стипенді субсидії допомога при народженні дитини та підтримка мало забезпечених родин які є стабільним джерелом доходу"
+    }
+  },
+  {
+    "id": "sample_060",
+    "audio_file": "sample_060.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Інші доходи передбачають спадщину, виграші, подарунки, які можуть покращити фінансовий стан, але не є постійними.",
+    "normalized_text": "Інші доходи передбачають спадщину, виграші, подарунки, які можуть покращити фінансовий стан, але не є постійними.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.24,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.24,
+      "Respeecher/ukrainian-data2vec-asr": 0.24,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.24,
+      "Yehor/w2v-xls-r-uk": 0.24
+    },
+    "all_transcriptions": {
+      "large-v2": "Інші доходи передбачають спадщину, виграші, подарунки, які можуть покращити фінансовий стан, але не є постійними.",
+      "large-v3": "Інші доходи передбачають спадщину, виграші, подарунки, які можуть покращити фінансовий стан, але не є постійними.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Інші доходи передбачають спадщину, виграші, подарунки, які можуть покращити фінансовий стан, але не є постійними.",
+      "Respeecher/ukrainian-data2vec-asr": "інші доходи передбачають спадщину виграші подарунки які можуть покращити фінансовий стан  але не є постійними",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "інші доходи передбачають спадщину виграші подарунки які можуть покращити фінансовий стан але не є постійними",
+      "Yehor/w2v-xls-r-uk": "інші доходи передбачають спадщину виграші подарунки які можуть покращити фінансовий стан але не є постійними"
+    }
+  },
+  {
+    "id": "sample_061",
+    "audio_file": "sample_061.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Запозичення на кшталт кредитів і позик тимчасово допомагають покрити витрати, але їх треба буде повернути.",
+    "normalized_text": "Запозичення на кшталт кредитів і позик тимчасово допомагають покрити витрати, але їх треба буде повернути.",
+    "model_scores_wer": {
+      "large-v2": 0.2933,
+      "large-v3": 0.2933,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.3375,
+      "Respeecher/ukrainian-data2vec-asr": 0.3571,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3333,
+      "Yehor/w2v-xls-r-uk": 0.3333
+    },
+    "all_transcriptions": {
+      "large-v2": "Запозичення на кшталт кредитів і позик тимчасово допомагають покрити витрати, але їх треба буде повернути.",
+      "large-v3": "Запозичення на кшталт кредитів і позик тимчасово допомагають покрити витрати, але їх треба буде повернути.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "За позичення, на кшталт кредитів і позик тимчасово допомагають покрити витрати, але їх треба буде повернути.",
+      "Respeecher/ukrainian-data2vec-asr": "запозичення накшталт кридитів і позик тимчасово допомагають покрити витрати  але їх треба буде повернути",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "запозичення накшталт кредитів і позик тим часово допомагають покрити витрати але їх треба буде повернути",
+      "Yehor/w2v-xls-r-uk": "запозичення накшталт кредитів і позик тим часово допомагають покрити витрати але їх треба буде повернути"
+    }
+  },
+  {
+    "id": "sample_062",
+    "audio_file": "sample_062.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Доходи поділяються за ступенем прогнозованості.",
+    "normalized_text": "Доходи поділяються за ступенем прогнозованості.",
+    "model_scores_wer": {
+      "large-v2": 0.44,
+      "large-v3": 0.44,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.44,
+      "Respeecher/ukrainian-data2vec-asr": 0.48,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.85,
+      "Yehor/w2v-xls-r-uk": 0.88
+    },
+    "all_transcriptions": {
+      "large-v2": "Доходи поділяються за ступенем прогнозованості.",
+      "large-v3": "Доходи поділяються за ступенем прогнозованості.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Доходи поділяються за ступенем прогнозованості.",
+      "Respeecher/ukrainian-data2vec-asr": "доходи поділяються за ступенем прогнозованості",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "доходи поділяються заступленим прогнозованості",
+      "Yehor/w2v-xls-r-uk": "до ходи поділяються заступеним прогнозованості"
+    }
+  },
+  {
+    "id": "sample_063",
+    "audio_file": "sample_063.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "очікувані регулярні доходи",
+    "normalized_text": "очікувані регулярні доходи",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.4,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.5333,
+      "Respeecher/ukrainian-data2vec-asr": 0.2667,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2667,
+      "Yehor/w2v-xls-r-uk": 0.2667
+    },
+    "all_transcriptions": {
+      "large-v2": "очікувані регулярні доходи.",
+      "large-v3": "Очікувані регулярні доходи",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Очікувані регулярні доходи.",
+      "Respeecher/ukrainian-data2vec-asr": "очікувані регулярні доходи",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "очікувані регулярні доходи",
+      "Yehor/w2v-xls-r-uk": "очікувані регулярні доходи"
+    }
+  },
+  {
+    "id": "sample_064",
+    "audio_file": "sample_064.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це ті, що надходять стабільно, наприклад, заробітна плата, пенсія чи дохід від оренди.",
+    "normalized_text": "Це ті, що надходять стабільно, наприклад, заробітна плата, пенсія чи дохід від оренди.",
+    "model_scores_wer": {
+      "large-v2": 0.2923,
+      "large-v3": 0.2923,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2923,
+      "Respeecher/ukrainian-data2vec-asr": 0.3538,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2923,
+      "Yehor/w2v-xls-r-uk": 0.2923
+    },
+    "all_transcriptions": {
+      "large-v2": "Це ті, що надходять стабільно, наприклад, заробітна плата, пенсія чи дохід від оренди.",
+      "large-v3": "Це ті, що надходять стабільно, наприклад, заробітна плата, пенсія чи дохід від оренди.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це ті, що надходять стабільно, наприклад, заробітна плата, пенсія чи дохід від оренди.",
+      "Respeecher/ukrainian-data2vec-asr": "це ті що надходять стабільно наприклад заробітна плата пенція чи дохід від оренди",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це ті що надходять стабільно наприклад заробітна плата пенсія чи дохід від оренди",
+      "Yehor/w2v-xls-r-uk": "це ті що надходять стабільно наприклад заробітна плата пенсія чи дохід від оренди"
+    }
+  },
+  {
+    "id": "sample_065",
+    "audio_file": "sample_065.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Вони дозволяють планувати бюджет на довгострокову перспективу.",
+    "normalized_text": "Вони дозволяють планувати бюджет на довгострокову перспективу.",
+    "model_scores_wer": {
+      "large-v2": 0.2286,
+      "large-v3": 0.2286,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2286,
+      "Respeecher/ukrainian-data2vec-asr": 0.2286,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4571,
+      "Yehor/w2v-xls-r-uk": 0.2286
+    },
+    "all_transcriptions": {
+      "large-v2": "Вони дозволяють планувати бюджет на довгострокову перспективу.",
+      "large-v3": "Вони дозволяють планувати бюджет на довгострокову перспективу.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Вони дозволяють планувати бюджет на довгострокову перспективу.",
+      "Respeecher/ukrainian-data2vec-asr": "вони дозволяють планувати бюджет на довгострокову перспективу",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "вони дозволяють планувати бюджет надовгу строкову перспективу",
+      "Yehor/w2v-xls-r-uk": "вони дозволяють планувати бюджет на довгострокову перспективу"
+    }
+  },
+  {
+    "id": "sample_066",
+    "audio_file": "sample_066.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Сезонні або тимчасові доходи змінюються залежно від пори року чи ситуації, наприклад, від продажу сільськогосподарської продукції або сезонної роботи.",
+    "normalized_text": "Сезонні або тимчасові доходи змінюються залежно від пори року чи ситуації, наприклад, від продажу сільськогосподарської продукції або сезонної роботи.",
+    "model_scores_wer": {
+      "large-v2": 0.2211,
+      "large-v3": 0.2211,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2211,
+      "Respeecher/ukrainian-data2vec-asr": 0.3053,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.42,
+      "Yehor/w2v-xls-r-uk": 0.2737
+    },
+    "all_transcriptions": {
+      "large-v2": "Сезонні або тимчасові доходи змінюються залежно від пори року чи ситуації, наприклад, від продажу сільськогосподарської продукції або сезонної роботи.",
+      "large-v3": "Сезонні або тимчасові доходи змінюються залежно від пори року чи ситуації, наприклад, від продажу сільськогосподарської продукції або сезонної роботи.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Сезонні або тимчасові доходи змінюються залежно від пори року чи ситуації, наприклад, від продажу сільськогосподарської продукції або сезонної роботи.",
+      "Respeecher/ukrainian-data2vec-asr": "сезонні або тим часові доходи змінюються залежно від пори року чи ситтуаціїнаприклад від продажу сільськогосподарської продукції або сезонної роботи",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "сезонні або тим часові доходи змінюється залежно від пори року чи ситуації наприклад відпродажу сільсько господарської продукції або сезонної роботи",
+      "Yehor/w2v-xls-r-uk": "сезонні або тимчасові доходи змінюються залежно від пори року чи ситуації наприклад від продажу сільсько-господарської продукції або сезонної роботи"
+    }
+  },
+  {
+    "id": "sample_067",
+    "audio_file": "sample_067.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Такі доходи важко повністю передбачити, але вони можуть бути значними в певні періоди.",
+    "normalized_text": "Такі доходи важко повністю передбачити, але вони можуть бути значними в певні періоди.",
+    "model_scores_wer": {
+      "large-v2": 0.1385,
+      "large-v3": 0.1385,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1385,
+      "Respeecher/ukrainian-data2vec-asr": 0.1385,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1385,
+      "Yehor/w2v-xls-r-uk": 0.1385
+    },
+    "all_transcriptions": {
+      "large-v2": "Такі доходи важко повністю передбачити, але вони можуть бути значними в певні періоди.",
+      "large-v3": "Такі доходи важко повністю передбачити, але вони можуть бути значними в певні періоди.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Такі доходи важко повністю передбачити, але вони можуть бути значними в певні періоди.",
+      "Respeecher/ukrainian-data2vec-asr": "такі доходи важко повністю передбачити  але вони можуть бути значними в певні періоди",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "такі доходи важко повністю передбачити але вони можуть бути значними в певні періоди",
+      "Yehor/w2v-xls-r-uk": "такі доходи важко повністю передбачити але вони можуть бути значними в певні періоди"
+    }
+  },
+  {
+    "id": "sample_068",
+    "audio_file": "sample_068.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "і нарешті",
+    "normalized_text": "і нарешті",
+    "model_scores_wer": {
+      "large-v2": 0.8,
+      "large-v3": 0.8,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.8,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "І нарешті...",
+      "large-v3": "І нарешті.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "І нарешті,",
+      "Respeecher/ukrainian-data2vec-asr": "і нарешті",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "і нарешті",
+      "Yehor/w2v-xls-r-uk": "і нарешті"
+    }
+  },
+  {
+    "id": "sample_069",
+    "audio_file": "sample_069.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "випадкові доходи",
+    "normalized_text": "випадкові доходи",
+    "model_scores_wer": {
+      "large-v2": 0.7,
+      "large-v3": 0.5,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.5,
+      "Respeecher/ukrainian-data2vec-asr": 0.3,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "випадкові доходи.",
+      "large-v3": "Випадкові доходи",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Випадкові доходи",
+      "Respeecher/ukrainian-data2vec-asr": "випадкові доходи",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "випадкові доходи",
+      "Yehor/w2v-xls-r-uk": "випадкові доходи"
+    }
+  },
+  {
+    "id": "sample_070",
+    "audio_file": "sample_070.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це ті, що важко спрогнозувати, але вони можуть мати значний вплив на фінансовий стан сім'ї.",
+    "normalized_text": "Це ті, що важко спрогнозувати, але вони можуть мати значний вплив на фінансовий стан сім'ї.",
+    "model_scores_wer": {
+      "large-v2": 0.1733,
+      "large-v3": 0.1733,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1733,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2714
+    },
+    "all_transcriptions": {
+      "large-v2": "Це ті, що важко спрогнозувати, але вони можуть мати значний вплив на фінансовий стан сім'ї.",
+      "large-v3": "Це ті, що важко спрогнозувати, але вони можуть мати значний вплив на фінансовий стан сім'ї.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це ті, що важко спрогнозувати, але вони можуть мати значний вплив на фінансовий стан сім'ї.",
+      "Respeecher/ukrainian-data2vec-asr": "це ті що важко спрогнозувати але вони можуть мати значний вплив на фінансовий стан сімї",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це ті що важко спрогнозувати але вони можуть мати значний вплив на фінансовий стан сім'ї",
+      "Yehor/w2v-xls-r-uk": "це ті що важко спрогнозувати але вони можуть мати значний вплив на фінансовий стансім'ї"
+    }
+  },
+  {
+    "id": "sample_071",
+    "audio_file": "sample_071.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це подарунки.",
+    "normalized_text": "Це подарунки.",
+    "model_scores_wer": {
+      "large-v2": 0.6,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Це подарунки.",
+      "large-v3": "Це подарунки.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це подарунки.",
+      "Respeecher/ukrainian-data2vec-asr": "це подарунки",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це подарунки",
+      "Yehor/w2v-xls-r-uk": "це подарунки"
+    }
+  },
+  {
+    "id": "sample_072",
+    "audio_file": "sample_072.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "виграші або премії, які дають за особливі досягнення або на свята.",
+    "normalized_text": "виграші або премії, які дають за особливі досягнення або на свята.",
+    "model_scores_wer": {
+      "large-v2": 0.1091,
+      "large-v3": 0.1091,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1091,
+      "Respeecher/ukrainian-data2vec-asr": 0.1091,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1091,
+      "Yehor/w2v-xls-r-uk": 0.1091
+    },
+    "all_transcriptions": {
+      "large-v2": "виграші або премії, які дають за особливі досягнення або на свята.",
+      "large-v3": "виграші або премії, які дають за особливі досягнення або на свята.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "виграші або премії, які дають за особливі досягнення або на свята.",
+      "Respeecher/ukrainian-data2vec-asr": "виграші або премії які дають за особливі досягнення  або на свята",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "виграші або премії які дають за особливі досягнення або на свята",
+      "Yehor/w2v-xls-r-uk": "виграші або премії які дають за особливі досягнення або на свята"
+    }
+  },
+  {
+    "id": "sample_073",
+    "audio_file": "sample_073.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Оскільки вони випадкові, їх не варто враховувати під час складання основного бюджету, але вони можуть бути використані для створення резервного фонду.",
+    "normalized_text": "Оскільки вони випадкові, їх не варто враховувати під час складання основного бюджету, але вони можуть бути використані для створення резервного фонду.",
+    "model_scores_wer": {
+      "large-v2": 0.181,
+      "large-v3": 0.181,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.181,
+      "Respeecher/ukrainian-data2vec-asr": 0.3474,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1905,
+      "Yehor/w2v-xls-r-uk": 0.28
+    },
+    "all_transcriptions": {
+      "large-v2": "Оскільки вони випадкові, їх не варто враховувати під час складання основного бюджету, але вони можуть бути використані для створення резервного фонду.",
+      "large-v3": "Оскільки вони випадкові, їх не варто враховувати під час складання основного бюджету, але вони можуть бути використані для створення резервного фонду.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Оскільки вони випадкові, їх не варто враховувати під час складання основного бюджету, але вони можуть бути використані для створення резервного фонду.",
+      "Respeecher/ukrainian-data2vec-asr": "оскільки вони випадкові їх не варто враховувати підчас складання основного бюджеттуале вони можуть бути використані для сттворення резервного фонду",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "оскільки вони випадкові їх не варто враховувати під час складання основного бюджету але вони можуть бути використані для створення резервного фонду",
+      "Yehor/w2v-xls-r-uk": "оскільки вони випадкові їх не варто враховувати підчас складання основного бюджету але вони можуть бути використені для створення резервного фонду"
+    }
+  },
+  {
+    "id": "sample_074",
+    "audio_file": "sample_074.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Кожен із цих видів доходів має своє практичне значення.",
+    "normalized_text": "Кожен із цих видів доходів має своє практичне значення.",
+    "model_scores_wer": {
+      "large-v2": 0.1333,
+      "large-v3": 0.1333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1333,
+      "Respeecher/ukrainian-data2vec-asr": 0.1333,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1333,
+      "Yehor/w2v-xls-r-uk": 0.1333
+    },
+    "all_transcriptions": {
+      "large-v2": "Кожен із цих видів доходів має своє практичне значення.",
+      "large-v3": "Кожен із цих видів доходів має своє практичне значення.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Кожен із цих видів доходів має своє практичне значення.",
+      "Respeecher/ukrainian-data2vec-asr": "кожен із цих видів доходів має своє практичне значення",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "кожен із цих видів доходів має своє практичне значення",
+      "Yehor/w2v-xls-r-uk": "кожен із цих видів доходів має своє практичне значення"
+    }
+  },
+  {
+    "id": "sample_075",
+    "audio_file": "sample_075.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Очікувані доходи дають основу для планування бюджету, а випадкові – формування резерву на непередбачені обставини.",
+    "normalized_text": "Очікувані доходи дають основу для планування бюджету, а випадкові – формування резерву на непередбачені обставини.",
+    "model_scores_wer": {
+      "large-v2": 0.1867,
+      "large-v3": 0.1867,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1867,
+      "Respeecher/ukrainian-data2vec-asr": 0.2429,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2571,
+      "Yehor/w2v-xls-r-uk": 0.2714
+    },
+    "all_transcriptions": {
+      "large-v2": "Очікувані доходи дають основу для планування бюджету, а випадкові – формування резерву на непередбачені обставини.",
+      "large-v3": "Очікувані доходи дають основу для планування бюджету, а випадкові – формування резерву на непередбачені обставини.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Очікувані доходи дають основу для планування бюджету, а випадкові – формування резерву на непередбачені обставини.",
+      "Respeecher/ukrainian-data2vec-asr": "очікуванні доходи дають основу для планування бюджету а випадкові формування резерву на непередбачені обсттавини",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "очікуванні доходи дають основу для планування бюджету а випадкові формування резерву на непередбаченні обставини",
+      "Yehor/w2v-xls-r-uk": "очікувані доходи дають основу для планування бюджету а випадкові формування резерву на непередбаченні обставини"
+    }
+  },
+  {
+    "id": "sample_076",
+    "audio_file": "sample_076.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Варто також зазначити, що на розмір трудових надходжень впливають різні чинники, як от вік, стан здоров'я, рівень освіти, досвід роботи та ситуація на ринку праці.",
+    "normalized_text": "Варто також зазначити, що на розмір трудових надходжень впливають різні чинники, як от вік, стан здоров'я, рівень освіти, досвід роботи та ситуація на ринку праці.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.24,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.25,
+      "Respeecher/ukrainian-data2vec-asr": 0.325,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.313,
+      "Yehor/w2v-xls-r-uk": 0.287
+    },
+    "all_transcriptions": {
+      "large-v2": "Варто також зазначити, що на розмір трудових надходжень впливають різні чинники, як от вік, стан здоров'я, рівень освіти, досвід роботи та ситуація на ринку праці.",
+      "large-v3": "Варто також зазначити, що на розмір трудових надходжень впливають різні чинники, як от вік, стан здоров'я, рівень освіти, досвід роботи та ситуація на ринку праці.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Варто також зазначити, що на розмір трудових надходжень впливають різні чинники, як-от вік, стан здоров'я, рівень освіти, досвід роботи та ситуація на ринку праці.",
+      "Respeecher/ukrainian-data2vec-asr": "варто також зазначити що на розмір трудових надходжень впливають різні чинники яккот вік стан здоровя рівень освіти досвід роботи та ситтуація на ринку праці",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "варто також зазначити що на розмір трудових надходжень впливають різнічинники як отвік стан здоров'я рівень освіти досвід роботи та ситуація на ринку праці",
+      "Yehor/w2v-xls-r-uk": "варто також зазначити що на розмір трудових надходжень впливають різні чинники якотвік стан здоров'я рівень освіти досвід роботи та ситуація на ринку праці"
+    }
+  },
+  {
+    "id": "sample_077",
+    "audio_file": "sample_077.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наприклад, молоді спеціалісти можуть мати менші доходи, ніж люди з великим досвідом, а в умовах економічної нестабільності або безробіття трудові доходи можуть бути непостійними.",
+    "normalized_text": "Наприклад, молоді спеціалісти можуть мати менші доходи, ніж люди з великим досвідом, а в умовах економічної нестабільності або безробіття трудові доходи можуть бути непостійними.",
+    "model_scores_wer": {
+      "large-v2": 0.15,
+      "large-v3": 0.15,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.15,
+      "Respeecher/ukrainian-data2vec-asr": 0.2522,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.15,
+      "Yehor/w2v-xls-r-uk": 0.232
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад, молоді спеціалісти можуть мати менші доходи, ніж люди з великим досвідом, а в умовах економічної нестабільності або безробіття трудові доходи можуть бути непостійними.",
+      "large-v3": "Наприклад, молоді спеціалісти можуть мати менші доходи, ніж люди з великим досвідом, а в умовах економічної нестабільності або безробіття трудові доходи можуть бути непостійними.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад, молоді спеціалісти можуть мати менші доходи, ніж люди з великим досвідом, а в умовах економічної нестабільності або безробіття трудові доходи можуть бути непостійними.",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад молоді спеціалісти можуть маи менші доходи ніж люди з великим досвідом а в умовах економічної нестабільності або безробіттятрудові доходи можуть бути непостійними",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наприклад молоді спеціалісти можуть мати менші доходи ніж люди з великим досвідом а в умовах економічної нестабільності або безробіття трудові доходи можуть бути непостійними",
+      "Yehor/w2v-xls-r-uk": "наприклад молоді спеціалісти можуть ати менші доходи ніж люди з великим досвідом а в умовах економічної н стабільності або безробіття трудові доходи можуть бути непостійними"
+    }
+  },
+  {
+    "id": "sample_078",
+    "audio_file": "sample_078.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Що ж до нетрудових доходів?",
+    "normalized_text": "Що ж до нетрудових доходів?",
+    "model_scores_wer": {
+      "large-v2": 0.32,
+      "large-v3": 0.32,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.48,
+      "Respeecher/ukrainian-data2vec-asr": 0.32,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.48,
+      "Yehor/w2v-xls-r-uk": 0.32
+    },
+    "all_transcriptions": {
+      "large-v2": "Що ж до нетрудових доходів?",
+      "large-v3": "Що ж до нетрудових доходів?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Що ж, до нетрудових доходів?",
+      "Respeecher/ukrainian-data2vec-asr": "що ж до нетрудових доходів",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "що ж до нитрудових доходів",
+      "Yehor/w2v-xls-r-uk": "що ж до нетрудових доходів"
+    }
+  },
+  {
+    "id": "sample_079",
+    "audio_file": "sample_079.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "то на їхній розмір впливають такі чинники, як уміння управляти фінансами, зміни в законодавстві чи коливання ринкової вартості активів.",
+    "normalized_text": "то на їхній розмір впливають такі чинники, як уміння управляти фінансами, зміни в законодавстві чи коливання ринкової вартості активів.",
+    "model_scores_wer": {
+      "large-v2": 0.1158,
+      "large-v3": 0.1158,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1158,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1158,
+      "Yehor/w2v-xls-r-uk": 0.1158
+    },
+    "all_transcriptions": {
+      "large-v2": "то на їхній розмір впливають такі чинники, як уміння управляти фінансами, зміни в законодавстві чи коливання ринкової вартості активів.",
+      "large-v3": "то на їхній розмір впливають такі чинники, як уміння управляти фінансами, зміни в законодавстві чи коливання ринкової вартості активів.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "то на їхній розмір впливають такі чинники, як уміння управляти фінансами, зміни в законодавстві чи коливання ринкової вартості активів.",
+      "Respeecher/ukrainian-data2vec-asr": "то на їхній розмір впливають такі чинники як уміння управляи фінансами зміни у законодавстві чи коливання ринкової вартості активів",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "то на їхній розмір впливають такі чинники як уміння управляти фінансами зміни в законодавстві чи коливання ринкової вартості активів",
+      "Yehor/w2v-xls-r-uk": "то на їхній розмір впливають такі чинники як уміння управляти фінансами зміни в законодавстві чи коливання ринкової вартості активів"
+    }
+  },
+  {
+    "id": "sample_080",
+    "audio_file": "sample_080.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "а тепер",
+    "normalized_text": "а тепер",
+    "model_scores_wer": {
+      "large-v2": 0.8,
+      "large-v3": 0.7,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "А тепер...",
+      "large-v3": "А тепер?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "А тепер?",
+      "Respeecher/ukrainian-data2vec-asr": "а тепер",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а тепер",
+      "Yehor/w2v-xls-r-uk": "а тепер"
+    }
+  },
+  {
+    "id": "sample_081",
+    "audio_file": "sample_081.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "пропоную закріпити матеріал.",
+    "normalized_text": "пропоную закріпити матеріал.",
+    "model_scores_wer": {
+      "large-v2": 0.3333,
+      "large-v3": 0.4667,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.4667,
+      "Respeecher/ukrainian-data2vec-asr": 0.3333,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3333,
+      "Yehor/w2v-xls-r-uk": 0.3333
+    },
+    "all_transcriptions": {
+      "large-v2": "пропоную закріпити матеріал.",
+      "large-v3": "Пропоную закріпити матеріал.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Пропоную закріпити матеріал.",
+      "Respeecher/ukrainian-data2vec-asr": "пропоную закріпити матеріал",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "пропоную закріпити матеріал",
+      "Yehor/w2v-xls-r-uk": "пропоную закріпити матеріал"
+    }
+  },
+  {
+    "id": "sample_082",
+    "audio_file": "sample_082.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "до якого виду доходів належить орендна плата за квартиру.",
+    "normalized_text": "до якого виду доходів належить орендна плата за квартиру.",
+    "model_scores_wer": {
+      "large-v2": 0.0667,
+      "large-v3": 0.0667,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.0667,
+      "Respeecher/ukrainian-data2vec-asr": 0.0667,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.0667,
+      "Yehor/w2v-xls-r-uk": 0.0667
+    },
+    "all_transcriptions": {
+      "large-v2": "до якого виду доходів належить орендна плата за квартиру.",
+      "large-v3": "до якого виду доходів належить орендна плата за квартиру.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "до якого виду доходів належить орендна плата за квартиру.",
+      "Respeecher/ukrainian-data2vec-asr": "до якого виду доходів належить орендна плата за квартиру",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "до якого виду доходів належить орендна плата за квартиру",
+      "Yehor/w2v-xls-r-uk": "до якого виду доходів належить орендна плата за квартиру"
+    }
+  },
+  {
+    "id": "sample_083",
+    "audio_file": "sample_083.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "до нетрудових доходів.",
+    "normalized_text": "до нетрудових доходів.",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.4,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6667,
+      "Respeecher/ukrainian-data2vec-asr": 0.7,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "до нетрудових доходів.",
+      "large-v3": "до нетрудових доходів.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "До нетрудових доходів.",
+      "Respeecher/ukrainian-data2vec-asr": "до не трудових доходів",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "до нетрудових доходів",
+      "Yehor/w2v-xls-r-uk": "до нетрудових доходів"
+    }
+  },
+  {
+    "id": "sample_084",
+    "audio_file": "sample_084.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Орендна плата є доходом, який отримується поза безпосередньою участю в трудовому процесі.",
+    "normalized_text": "Орендна плата є доходом, який отримується поза безпосередньою участю в трудовому процесі.",
+    "model_scores_wer": {
+      "large-v2": 0.15,
+      "large-v3": 0.15,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.15,
+      "Respeecher/ukrainian-data2vec-asr": 0.15,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.15,
+      "Yehor/w2v-xls-r-uk": 0.15
+    },
+    "all_transcriptions": {
+      "large-v2": "Орендна плата є доходом, який отримується поза безпосередньою участю в трудовому процесі.",
+      "large-v3": "Орендна плата є доходом, який отримується поза безпосередньою участю в трудовому процесі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Орендна плата є доходом, який отримується поза безпосередньою участю в трудовому процесі.",
+      "Respeecher/ukrainian-data2vec-asr": "орендна плата є доходом який отримується поза безпосередньою участю в трудовому процесі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "орендна плата є доходом який отримується поза безпосередньою участю в трудовому процесі",
+      "Yehor/w2v-xls-r-uk": "орендна плата є доходом який отримується поза безпосередньою участю в трудовому процесі"
+    }
+  },
+  {
+    "id": "sample_085",
+    "audio_file": "sample_085.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "оскільки ви просто здаєте нерухомість в оренду, не виконуючи фізичну роботу.",
+    "normalized_text": "оскільки ви просто здаєте нерухомість в оренду, не виконуючи фізичну роботу.",
+    "model_scores_wer": {
+      "large-v2": 0.1455,
+      "large-v3": 0.1455,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1455,
+      "Respeecher/ukrainian-data2vec-asr": 0.1636,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2364,
+      "Yehor/w2v-xls-r-uk": 0.28
+    },
+    "all_transcriptions": {
+      "large-v2": "оскільки ви просто здаєте нерухомість в оренду, не виконуючи фізичну роботу.",
+      "large-v3": "оскільки ви просто здаєте нерухомість в оренду, не виконуючи фізичну роботу.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "оскільки ви просто здаєте нерухомість в оренду, не виконуючи фізичну роботу.",
+      "Respeecher/ukrainian-data2vec-asr": "оскільки ви просто здаєте нерухомість в оренду не виконуючи фізичну роботу",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "оскільки ви просто здаєте неруховмість в оренду не виконуючи фізичну роботу",
+      "Yehor/w2v-xls-r-uk": "оскільки ви просто здаєте нерухомість воренду не виконуючи фізичну роботу"
+    }
+  },
+  {
+    "id": "sample_086",
+    "audio_file": "sample_086.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Чи є доходи підприємця трудовими надходженнями?",
+    "normalized_text": "Чи є доходи підприємця трудовими надходженнями?",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2
+    },
+    "all_transcriptions": {
+      "large-v2": "Чи є доходи підприємця трудовими надходженнями?",
+      "large-v3": "Чи є доходи підприємця трудовими надходженнями?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Чи є доходи підприємця трудовими надходженнями?",
+      "Respeecher/ukrainian-data2vec-asr": "чи є доходи підприємця трудовими надходженнями",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "чи є доходи підприємця трудовими надходженнями",
+      "Yehor/w2v-xls-r-uk": "чи є доходи підприємця трудовими надходженнями"
+    }
+  },
+  {
+    "id": "sample_087",
+    "audio_file": "sample_087.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "Так, якщо він активно веде справу.",
+    "normalized_text": "Так, якщо він активно веде справу.",
+    "model_scores_wer": {
+      "large-v2": 0.2667,
+      "large-v3": 0.2333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2333,
+      "Respeecher/ukrainian-data2vec-asr": 0.2333,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2667,
+      "Yehor/w2v-xls-r-uk": 0.2333
+    },
+    "all_transcriptions": {
+      "large-v2": "так, якщо він активно веде справу.",
+      "large-v3": "Так, якщо він активно веде справу.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Так, якщо він активно веде справу.",
+      "Respeecher/ukrainian-data2vec-asr": "так якщо він активно веде справу",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "так якщо він активно веде справо",
+      "Yehor/w2v-xls-r-uk": "так якщо він активно веде справу"
+    }
+  },
+  {
+    "id": "sample_088",
+    "audio_file": "sample_088.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "підприємницький дохід можна вважати трудовим оскільки він є результатом активної діяльності підприємця його праці та участі  у бізнес процесі",
+    "normalized_text": "підприємницький дохід можна вважати трудовим оскільки він є результатом активної діяльності підприємця його праці та участі у бізнес процесі",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.1895,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.1895
+    },
+    "all_transcriptions": {
+      "large-v2": "Підприємницький дохід можна вважати трудовим, оскільки він є результатом активної діяльності підприємця, його праці та участі у бізнес-процесі.",
+      "large-v3": "Підприємницький дохід можна вважати трудовим, оскільки він є результатом активної діяльності підприємця, його праці та участі у бізнес-процесі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Підприємницький дохід можна вважати трудовим, оскільки він є результатом активної діяльності підприємця, його праці та участі у бізнес-процесі.",
+      "Respeecher/ukrainian-data2vec-asr": "підприємницький дохід можна вважати трудовим оскільки він є результатом активної діяльності підприємця його праці та участі  у бізнес процесі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "підприємницький дохід можна вважати трудовим о скільки він є результатом активної діяльності підприємця його прації та участі у бізнес процесі",
+      "Yehor/w2v-xls-r-uk": "підприємницький дохід можна вважати трудовим оскільки він є результатом активної діяльності підприємця його праці та участі у бізнес процесі"
+    }
+  },
+  {
+    "id": "sample_089",
+    "audio_file": "sample_089.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Рухаємося далі.",
+    "normalized_text": "Рухаємося далі.",
+    "model_scores_wer": {
+      "large-v2": 0.6,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Рухаємося далі.",
+      "large-v3": "Рухаємося далі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Рухаємося далі.",
+      "Respeecher/ukrainian-data2vec-asr": "рухаємося далі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "рухаємося далі",
+      "Yehor/w2v-xls-r-uk": "рухаємося далі"
+    }
+  },
+  {
+    "id": "sample_090",
+    "audio_file": "sample_090.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Питання оподаткування є важливою частиною аналізу сімейних доходів.",
+    "normalized_text": "Питання оподаткування є важливою частиною аналізу сімейних доходів.",
+    "model_scores_wer": {
+      "large-v2": 0.15,
+      "large-v3": 0.15,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.15,
+      "Respeecher/ukrainian-data2vec-asr": 0.15,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.15,
+      "Yehor/w2v-xls-r-uk": 0.15
+    },
+    "all_transcriptions": {
+      "large-v2": "Питання оподаткування є важливою частиною аналізу сімейних доходів.",
+      "large-v3": "Питання оподаткування є важливою частиною аналізу сімейних доходів.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Питання оподаткування є важливою частиною аналізу сімейних доходів.",
+      "Respeecher/ukrainian-data2vec-asr": "питання оподаткування є важливою частиною аналізу сімейних доходів",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "питання оподаткування є важливою частиною аналізу сімейних доходів",
+      "Yehor/w2v-xls-r-uk": "питання оподаткування є важливою частиною аналізу сімейних доходів"
+    }
+  },
+  {
+    "id": "sample_091",
+    "audio_file": "sample_091.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Більшість трудових і нетрудових надходжень підлягають оподаткуванню згідно з чинним законодавством.",
+    "normalized_text": "Більшість трудових і нетрудових надходжень підлягають оподаткуванню згідно з чинним законодавством.",
+    "model_scores_wer": {
+      "large-v2": 0.2727,
+      "large-v3": 0.2727,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2727,
+      "Respeecher/ukrainian-data2vec-asr": 0.4615,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4182,
+      "Yehor/w2v-xls-r-uk": 0.44
+    },
+    "all_transcriptions": {
+      "large-v2": "Більшість трудових і нетрудових надходжень підлягають оподаткуванню згідно з чинним законодавством.",
+      "large-v3": "Більшість трудових і нетрудових надходжень підлягають оподаткуванню згідно з чинним законодавством.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Більшість трудових і нетрудових надходжень підлягають оподаткуванню згідно з чинним законодавством.",
+      "Respeecher/ukrainian-data2vec-asr": "більшість трудових  і не трудових надходжень підлягають у податкуванню згідно з чинним законодавсттвом",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "більшість трудових і нетрудових надходжень підлягають у подадкуванню згідно чинним законодавством",
+      "Yehor/w2v-xls-r-uk": "більшість трудових і нетрудових надходжень підлягають оподаткуванню згідно зчинним законодавством"
+    }
+  },
+  {
+    "id": "sample_092",
+    "audio_file": "sample_092.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наприклад, частину податків сплачує роботодавець або фінансова установа, яка надає дохід.",
+    "normalized_text": "Наприклад, частину податків сплачує роботодавець або фінансова установа, яка надає дохід.",
+    "model_scores_wer": {
+      "large-v2": 0.2364,
+      "large-v3": 0.2364,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2364,
+      "Respeecher/ukrainian-data2vec-asr": 0.2364,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4462,
+      "Yehor/w2v-xls-r-uk": 0.2364
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад, частину податків сплачує роботодавець або фінансова установа, яка надає дохід.",
+      "large-v3": "Наприклад, частину податків сплачує роботодавець або фінансова установа, яка надає дохід.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад, частину податків сплачує роботодавець або фінансова установа, яка надає дохід.",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад частину податків сплачує роботодавець або фінансова установа яка надає дохід",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наприклад частину податків сплачує робото давець або фінансова установа яка на дає дохід",
+      "Yehor/w2v-xls-r-uk": "наприклад частину податків сплачує роботодавець або фінансова установа яка надає дохід"
+    }
+  },
+  {
+    "id": "sample_093",
+    "audio_file": "sample_093.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Це означає, що банк утримує податок із депозитних відсотків, а роботодавець – із заробітної плати.",
+    "normalized_text": "Це означає, що банк утримує податок із депозитних відсотків, а роботодавець – із заробітної плати.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2143,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2143,
+      "Yehor/w2v-xls-r-uk": 0.2143
+    },
+    "all_transcriptions": {
+      "large-v2": "Це означає, що банк утримує податок із депозитних відсотків, а роботодавець – із заробітної плати.",
+      "large-v3": "Це означає, що банк утримує податок із депозитних відсотків, а роботодавець – із заробітної плати.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Це означає, що банк утримує податок із депозитних відсотків, а роботодавець – із заробітної плати.",
+      "Respeecher/ukrainian-data2vec-asr": "це означає що банк утримує податок із депозитних відсотків  а роботодавець із заробітної плати",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "це означає що банк утримує податок із депозитних відсотків а роботодавець із заробітної плати",
+      "Yehor/w2v-xls-r-uk": "це означає що банк утримує податок із депозитних відсотків а роботодавець із заробітної плати"
+    }
+  },
+  {
+    "id": "sample_094",
+    "audio_file": "sample_094.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "У таких випадках ми говоримо про чистий дохід, адже після утримання податків працівник отримує на руки суму, що залишилася.",
+    "normalized_text": "У таких випадках ми говоримо про чистий дохід, адже після утримання податків працівник отримує на руки суму, що залишилася.",
+    "model_scores_wer": {
+      "large-v2": 0.1579,
+      "large-v3": 0.1579,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1579,
+      "Respeecher/ukrainian-data2vec-asr": 0.1579,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2556
+    },
+    "all_transcriptions": {
+      "large-v2": "У таких випадках ми говоримо про чистий дохід, адже після утримання податків працівник отримує на руки суму, що залишилася.",
+      "large-v3": "У таких випадках ми говоримо про чистий дохід, адже після утримання податків працівник отримує на руки суму, що залишилася.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "У таких випадках ми говоримо про чистий дохід, адже після утримання податків працівник отримує на руки суму, що залишилася.",
+      "Respeecher/ukrainian-data2vec-asr": "у таких випадках ми говоримо про чистий дохід адже після утримання податків працівник отримує на руки суму що залишилася",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "у таких випадках ми говоримо про чистий дохід адже після утримання податків працівник утримує на руки суму що залишилася",
+      "Yehor/w2v-xls-r-uk": "у таких випадках ми говоримо прочистий дохід адже після утримання податків працівник отримує на руки суму що залишилася"
+    }
+  },
+  {
+    "id": "sample_095",
+    "audio_file": "sample_095.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Інші ж надходження, зокрема дохід від оренди житла, продажу майна чи цінних паперів, сім'я повинна декларувати самостійно.",
+    "normalized_text": "Інші ж надходження, зокрема дохід від оренди житла, продажу майна чи цінних паперів, сім'я повинна декларувати самостійно.",
+    "model_scores_wer": {
+      "large-v2": 0.3294,
+      "large-v3": 0.3294,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.3529,
+      "Respeecher/ukrainian-data2vec-asr": 0.4222,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.5333,
+      "Yehor/w2v-xls-r-uk": 0.575
+    },
+    "all_transcriptions": {
+      "large-v2": "Інші ж надходження, зокрема дохід від оренди житла, продажу майна чи цінних паперів, сім'я повинна декларувати самостійно.",
+      "large-v3": "Інші ж надходження, зокрема дохід від оренди житла, продажу майна чи цінних паперів, сім'я повинна декларувати самостійно.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Інші ж надходження, зокрема, дохід від оренди житла, продажу майна чи цінних паперів, сім'я повинна декларувати самостійно.",
+      "Respeecher/ukrainian-data2vec-asr": "інші ж надходження з окрема дохід від оренди життла продажу майна чи цінних паперів сімя повинна декларувати самостійно",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "іншіш надходження зокрема дохід від оренди житла продажу майна чицінних паперів сім'я повинна декларувати самостійно",
+      "Yehor/w2v-xls-r-uk": "інші ж надходження з окрема дохід від оренди житла продажумайна чецінних паперів сім'я повинна декларувати самостійно"
+    }
+  },
+  {
+    "id": "sample_096",
+    "audio_file": "sample_096.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Тоді податки сплачує особисто отримувач доходу.",
+    "normalized_text": "Тоді податки сплачує особисто отримувач доходу.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2
+    },
+    "all_transcriptions": {
+      "large-v2": "Тоді податки сплачує особисто отримувач доходу.",
+      "large-v3": "Тоді податки сплачує особисто отримувач доходу.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Тоді податки сплачує особисто отримувач доходу.",
+      "Respeecher/ukrainian-data2vec-asr": "тоді податки сплачує особисто отримувач доходу",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "тоді податки сплачує особисто отримувач доходу",
+      "Yehor/w2v-xls-r-uk": "тоді податки сплачує особисто отримувач доходу"
+    }
+  },
+  {
+    "id": "sample_097",
+    "audio_file": "sample_097.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "тобто ви самі маєте подати податкову декларацію і внести відповідні платежі.",
+    "normalized_text": "тобто ви самі маєте подати податкову декларацію і внести відповідні платежі.",
+    "model_scores_wer": {
+      "large-v2": 0.1091,
+      "large-v3": 0.1455,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1455,
+      "Respeecher/ukrainian-data2vec-asr": 0.1091,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1091,
+      "Yehor/w2v-xls-r-uk": 0.1818
+    },
+    "all_transcriptions": {
+      "large-v2": "тобто ви самі маєте подати податкову декларацію і внести відповідні платежі.",
+      "large-v3": "Тобто ви самі маєте подати податкову декларацію і внести відповідні платежі.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Тобто ви самі маєте подати податкову декларацію і внести відповідні платежі.",
+      "Respeecher/ukrainian-data2vec-asr": "тобто ви самі маєте подати податкову декларацію і внести відповідні платежі",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "тобто ви самі маєте подати податкову декларацію і внести відповідні платежі",
+      "Yehor/w2v-xls-r-uk": "тобто ви самі маєте подати пдаткову декларацію і внести відповідні платежі"
+    }
+  },
+  {
+    "id": "sample_098",
+    "audio_file": "sample_098.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Окрему увагу слід приділити оподаткуванню пільг і додаткових благ.",
+    "normalized_text": "Окрему увагу слід приділити оподаткуванню пільг і додаткових благ.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2222,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.46,
+      "Yehor/w2v-xls-r-uk": 0.2222
+    },
+    "all_transcriptions": {
+      "large-v2": "Окрему увагу слід приділити оподаткуванню пільг і додаткових благ.",
+      "large-v3": "Окрему увагу слід приділити оподаткуванню пільг і додаткових благ.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Окрему увагу слід приділити оподаткуванню пільг і додаткових благ.",
+      "Respeecher/ukrainian-data2vec-asr": "окрему увагу слід приділити оподаткуванню пільг і додаткових благ",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "окрему увагу слід приділити о податкуванню пільх і додаткових блах",
+      "Yehor/w2v-xls-r-uk": "окрему увагу слід приділити оподаткуванню пільг і додаткових благ"
+    }
+  },
+  {
+    "id": "sample_099",
+    "audio_file": "sample_099.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наприклад, якщо роботодавець сплачує за працівника страхування або інші пільги, сума такого внеску теж може оподатковуватися.",
+    "normalized_text": "Наприклад, якщо роботодавець сплачує за працівника страхування або інші пільги, сума такого внеску теж може оподатковуватися.",
+    "model_scores_wer": {
+      "large-v2": 0.1375,
+      "large-v3": 0.1375,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1375,
+      "Respeecher/ukrainian-data2vec-asr": 0.1375,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2235,
+      "Yehor/w2v-xls-r-uk": 0.1375
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад, якщо роботодавець сплачує за працівника страхування або інші пільги, сума такого внеску теж може оподатковуватися.",
+      "large-v3": "Наприклад, якщо роботодавець сплачує за працівника страхування або інші пільги, сума такого внеску теж може оподатковуватися.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад, якщо роботодавець сплачує за працівника страхування або інші пільги, сума такого внеску теж може оподатковуватися.",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад якщо роботодавець сплачує за працівника страхування або інші пільги сума такого внеску теж може оподатковуватися",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наприклад якщо робото давить сплачує за працівника страхування або інші пільги сума такого внеску теж може оподатковуватися",
+      "Yehor/w2v-xls-r-uk": "наприклад якщо роботодавець сплачує за працівника страхування або інші пільги сума такого внеску теж може оподатковуватися"
+    }
+  },
+  {
+    "id": "sample_100",
+    "audio_file": "sample_100.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Однак не всі доходи підлягають оподаткуванню.",
+    "normalized_text": "Однак не всі доходи підлягають оподаткуванню.",
+    "model_scores_wer": {
+      "large-v2": 0.2333,
+      "large-v3": 0.2333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2333,
+      "Respeecher/ukrainian-data2vec-asr": 0.3714,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "Однак не всі доходи підлягають оподаткуванню.",
+      "large-v3": "Однак не всі доходи підлягають оподаткуванню.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Однак не всі доходи підлягають оподаткуванню.",
+      "Respeecher/ukrainian-data2vec-asr": "однак не всі доходи підлягають оу податкуванню",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "однак не всі доходи підлягають оподядкуванню",
+      "Yehor/w2v-xls-r-uk": "однак не всі доходи підлягають оподаткуванню"
+    }
+  },
+  {
+    "id": "sample_101",
+    "audio_file": "sample_101.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наприклад, пенсії, стипендії, а також деякі види соціальної допомоги часто не обкладаються податками.",
+    "normalized_text": "Наприклад, пенсії, стипендії, а також деякі види соціальної допомоги часто не обкладаються податками.",
+    "model_scores_wer": {
+      "large-v2": 0.2154,
+      "large-v3": 0.2154,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2154,
+      "Respeecher/ukrainian-data2vec-asr": 0.3077,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2923,
+      "Yehor/w2v-xls-r-uk": 0.2308
+    },
+    "all_transcriptions": {
+      "large-v2": "Наприклад, пенсії, стипендії, а також деякі види соціальної допомоги часто не обкладаються податками.",
+      "large-v3": "Наприклад, пенсії, стипендії, а також деякі види соціальної допомоги часто не обкладаються податками.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наприклад, пенсії, стипендії, а також деякі види соціальної допомоги часто не обкладаються податками.",
+      "Respeecher/ukrainian-data2vec-asr": "наприклад пенсії степендії а також деякі види соціальної допомоги частто не обкладаються податками",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наприклад пенсії стипендії а також деякі вийди соціальної допомоги часто не обкладаються податками",
+      "Yehor/w2v-xls-r-uk": "наприклад пенсії стипендії а також деякі види соціальної допомоги часто не обкладаються податками"
+    }
+  },
+  {
+    "id": "sample_102",
+    "audio_file": "sample_102.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Водночас діють податкові пільги за успадкування майна чи продажу нерухомості за певних умов, що дає змогу зменшити податкове навантаження на сім'ю.",
+    "normalized_text": "Водночас діють податкові пільги за успадкування майна чи продажу нерухомості за певних умов, що дає змогу зменшити податкове навантаження на сім'ю.",
+    "model_scores_wer": {
+      "large-v2": 0.1333,
+      "large-v3": 0.1333,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1333,
+      "Respeecher/ukrainian-data2vec-asr": 0.1636,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1455,
+      "Yehor/w2v-xls-r-uk": 0.1636
+    },
+    "all_transcriptions": {
+      "large-v2": "Водночас діють податкові пільги за успадкування майна чи продажу нерухомості за певних умов, що дає змогу зменшити податкове навантаження на сім'ю.",
+      "large-v3": "Водночас діють податкові пільги за успадкування майна чи продажу нерухомості за певних умов, що дає змогу зменшити податкове навантаження на сім'ю.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Водночас діють податкові пільги за успадкування майна чи продажу нерухомості за певних умов, що дає змогу зменшити податкове навантаження на сім'ю.",
+      "Respeecher/ukrainian-data2vec-asr": "в одночас діють податкові пільги за успаткування майна чи продажу нерухомості за певних умов що дає змогу зменшити податкове навантаження на сімю",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "в одночас діють податкові пільги за успадкування майна чи продажу нерухомості за певних умов що дає змогу зменшити податкове навантаження на сім'ю",
+      "Yehor/w2v-xls-r-uk": "в одночас діють податкові пільги за успаткування майна чи продажу нерухомості за певних умов що дає змогу зменшити податкове навантаження на сім'йо"
+    }
+  },
+  {
+    "id": "sample_103",
+    "audio_file": "sample_103.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Проте, варто пам'ятати, що платники податків, які умисно не декларують свої доходи або ухиляються від їхнього оподаткування, можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності.",
+    "normalized_text": "Проте, варто пам'ятати, що платники податків, які умисно не декларують свої доходи або ухиляються від їхнього оподаткування, можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності.",
+    "model_scores_wer": {
+      "large-v2": 0.1231,
+      "large-v3": 0.1231,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1231,
+      "Respeecher/ukrainian-data2vec-asr": 0.1615,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1538,
+      "Yehor/w2v-xls-r-uk": 0.1852
+    },
+    "all_transcriptions": {
+      "large-v2": "Проте, варто пам'ятати, що платники податків, які умисно не декларують свої доходи або ухиляються від їхнього оподаткування, можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності.",
+      "large-v3": "Проте, варто пам'ятати, що платники податків, які умисно не декларують свої доходи або ухиляються від їхнього оподаткування, можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Проте, варто пам'ятати, що платники податків, які умисно не декларують свої доходи або ухиляються від їхнього оподаткування, можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності.",
+      "Respeecher/ukrainian-data2vec-asr": "проте варто памятати що платники податків які умисно не декларують свої доходи або ухиляються від їхнього  податкування можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "проте варто пам'ятати що платники податків які умисно не декларують свої доходи або ухиляються від їхнього оподадкування можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності",
+      "Yehor/w2v-xls-r-uk": "про те варто пам'ятати що платники податків які умисно не декларують свої доходи або ухиляються від їхнього оподаткування можуть бути притягнуті до адміністративної або навіть кримінальної відповідальності"
+    }
+  },
+  {
+    "id": "sample_104",
+    "audio_file": "sample_104.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив.",
+    "normalized_text": "Правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив.",
+    "model_scores_wer": {
+      "large-v2": 0.08,
+      "large-v3": 0.08,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.08,
+      "Respeecher/ukrainian-data2vec-asr": 0.08,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.08,
+      "Yehor/w2v-xls-r-uk": 0.08
+    },
+    "all_transcriptions": {
+      "large-v2": "Правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив.",
+      "large-v3": "Правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив.",
+      "Respeecher/ukrainian-data2vec-asr": "правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив",
+      "Yehor/w2v-xls-r-uk": "правильне декларування доходів та своєчасна сплата податків допомагає забезпечити стабільність економіки та фінансування державних ініціатив"
+    }
+  },
+  {
+    "id": "sample_105",
+    "audio_file": "sample_105.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "а тепер",
+    "normalized_text": "а тепер",
+    "model_scores_wer": {
+      "large-v2": 0.8,
+      "large-v3": 0.7,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.7,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "А тепер...",
+      "large-v3": "А тепер?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "А тепер?",
+      "Respeecher/ukrainian-data2vec-asr": "а тепер",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а тепер",
+      "Yehor/w2v-xls-r-uk": "а тепер"
+    }
+  },
+  {
+    "id": "sample_106",
+    "audio_file": "sample_106.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Перейдемо до практики.",
+    "normalized_text": "Перейдемо до практики.",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.4,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.4,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "Перейдемо до практики.",
+      "large-v3": "Перейдемо до практики.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Перейдемо до практики.",
+      "Respeecher/ukrainian-data2vec-asr": "перейдемо до практики",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "перейдемо до практики",
+      "Yehor/w2v-xls-r-uk": "перейдемо до практики"
+    }
+  },
+  {
+    "id": "sample_107",
+    "audio_file": "sample_107.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Прочитайте наведені приклади та поділіть їх на трудові і нетрудові надходження.",
+    "normalized_text": "Прочитайте наведені приклади та поділіть їх на трудові і нетрудові надходження.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.3167,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3167,
+      "Yehor/w2v-xls-r-uk": 0.2727
+    },
+    "all_transcriptions": {
+      "large-v2": "Прочитайте наведені приклади та поділіть їх на трудові і нетрудові надходження.",
+      "large-v3": "Прочитайте наведені приклади та поділіть їх на трудові і нетрудові надходження.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Прочитайте наведені приклади та поділіть їх на трудові і нетрудові надходження.",
+      "Respeecher/ukrainian-data2vec-asr": "прочитайте наведені приклади та поділіть їх на трудові  і не трудові надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "прочитайте на ведені приклади та поділіть їх на трудові і нетрудові надходження",
+      "Yehor/w2v-xls-r-uk": "прочитайте наведені приклади та поділіть їх на труові і нетрудові надходження"
+    }
+  },
+  {
+    "id": "sample_108",
+    "audio_file": "sample_108.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Поставте відео на паузу, виконайте завдання та запишіть відповідь у коментарях.",
+    "normalized_text": "Поставте відео на паузу, виконайте завдання та запишіть відповідь у коментарях.",
+    "model_scores_wer": {
+      "large-v2": 0.2182,
+      "large-v3": 0.2182,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2182,
+      "Respeecher/ukrainian-data2vec-asr": 0.3455,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2909,
+      "Yehor/w2v-xls-r-uk": 0.2364
+    },
+    "all_transcriptions": {
+      "large-v2": "Поставте відео на паузу, виконайте завдання та запишіть відповідь у коментарях.",
+      "large-v3": "Поставте відео на паузу, виконайте завдання та запишіть відповідь у коментарях.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Поставте відео на паузу, виконайте завдання та запишіть відповідь у коментарях.",
+      "Respeecher/ukrainian-data2vec-asr": "поставте відоо на паузу виконаєте завдання та запишіть відповідь у коментарях",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "поставти відоо на паузу виконайте завдання та запишіть відповідь у коментарях",
+      "Yehor/w2v-xls-r-uk": "поставте відео на паузу виконайте завдання та запишіть відповідь у коментарях"
+    }
+  },
+  {
+    "id": "sample_109",
+    "audio_file": "sample_109.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "Молодці, ви впоралися.",
+    "normalized_text": "Молодці, ви впоралися.",
+    "model_scores_wer": {
+      "large-v2": 1.0,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.7333,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Молодці! Ви впоралися!",
+      "large-v3": "Молодці, ви впоралися.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Молодці, ви впоралися.",
+      "Respeecher/ukrainian-data2vec-asr": "молоці ви впоралися",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "молодці ви впорилися",
+      "Yehor/w2v-xls-r-uk": "молоці ви впоралися"
+    }
+  },
+  {
+    "id": "sample_110",
+    "audio_file": "sample_110.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Тепер переходимо до другого завдання.",
+    "normalized_text": "Тепер переходимо до другого завдання.",
+    "model_scores_wer": {
+      "large-v2": 0.24,
+      "large-v3": 0.24,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.24,
+      "Respeecher/ukrainian-data2vec-asr": 0.24,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.24,
+      "Yehor/w2v-xls-r-uk": 0.24
+    },
+    "all_transcriptions": {
+      "large-v2": "Тепер переходимо до другого завдання.",
+      "large-v3": "Тепер переходимо до другого завдання.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Тепер переходимо до другого завдання.",
+      "Respeecher/ukrainian-data2vec-asr": "тепер переходимо до другого завдання",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "тепер переходимо до другого завдання",
+      "Yehor/w2v-xls-r-uk": "тепер переходимо до другого завдання"
+    }
+  },
+  {
+    "id": "sample_111",
+    "audio_file": "sample_111.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "На основі уявної родини з чотирьох осіб складіть таблицю із прикладами доходів кожного члена родини та їхньою класифікацією.",
+    "normalized_text": "На основі уявної родини з чотирьох осіб складіть таблицю із прикладами доходів кожного члена родини та їхньою класифікацією.",
+    "model_scores_wer": {
+      "large-v2": 0.1778,
+      "large-v3": 0.1778,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1778,
+      "Respeecher/ukrainian-data2vec-asr": 0.2526,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4211,
+      "Yehor/w2v-xls-r-uk": 0.2526
+    },
+    "all_transcriptions": {
+      "large-v2": "На основі уявної родини з чотирьох осіб складіть таблицю із прикладами доходів кожного члена родини та їхньою класифікацією.",
+      "large-v3": "На основі уявної родини з чотирьох осіб складіть таблицю із прикладами доходів кожного члена родини та їхньою класифікацією.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "На основі уявної родини з чотирьох осіб складіть таблицю із прикладами доходів кожного члена родини та їхньою класифікацією.",
+      "Respeecher/ukrainian-data2vec-asr": "на основі уявної родини з чотирьох осіб складіть таблицю із прикладами до ходів кожного члена родини та їхньою класифікацією",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "на основі уявної родини щотирьох осіб складіть та блицю і з прикладами доходів кожного члена родини та їхньою класифікацією",
+      "Yehor/w2v-xls-r-uk": "на основі у явної родини з чотирьох осіб складіть таблицю із прикладами доходів кожного члена родини та їхньою класифікацією"
+    }
+  },
+  {
+    "id": "sample_112",
+    "audio_file": "sample_112.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "заповніть її вказавши джерело доходу вид і регулярність",
+    "normalized_text": "заповніть її вказавши джерело доходу вид і регулярність",
+    "model_scores_wer": {
+      "large-v2": 0.4857,
+      "large-v3": 0.4,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.4,
+      "Respeecher/ukrainian-data2vec-asr": 0.275,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.275,
+      "Yehor/w2v-xls-r-uk": 0.275
+    },
+    "all_transcriptions": {
+      "large-v2": "заповніть її, вказавши джерело доходу вид ірегулярність.",
+      "large-v3": "Заповніть її, вказавши джерело доходу, вид і регулярність.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Заповніть її, вказавши джерело доходу, вид і регулярність.",
+      "Respeecher/ukrainian-data2vec-asr": "заповніть її вказавши джерело доходу вид і регулярність",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "заповніть її вказавши джерело доходу вид і регулярність",
+      "Yehor/w2v-xls-r-uk": "заповніть її вказавши джерело доходу вид і регулярність"
+    }
+  },
+  {
+    "id": "sample_113",
+    "audio_file": "sample_113.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Поставте відео на паузу та виконайте завдання.",
+    "normalized_text": "Поставте відео на паузу та виконайте завдання.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2286,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3714,
+      "Yehor/w2v-xls-r-uk": 0.2286
+    },
+    "all_transcriptions": {
+      "large-v2": "Поставте відео на паузу та виконайте завдання.",
+      "large-v3": "Поставте відео на паузу та виконайте завдання.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Поставте відео на паузу та виконайте завдання.",
+      "Respeecher/ukrainian-data2vec-asr": "поставте відео на паузу та виконайте завдання",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "поставти відао на паузу та виконайте завдання",
+      "Yehor/w2v-xls-r-uk": "поставте відео на паузу та виконайте завдання"
+    }
+  },
+  {
+    "id": "sample_114",
+    "audio_file": "sample_114.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Чудово!",
+    "normalized_text": "Чудово!",
+    "model_scores_wer": {
+      "large-v2": 0.6,
+      "large-v3": 0.6,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.6,
+      "Respeecher/ukrainian-data2vec-asr": 0.6,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.6,
+      "Yehor/w2v-xls-r-uk": 0.6
+    },
+    "all_transcriptions": {
+      "large-v2": "Чудово!",
+      "large-v3": "Чудово!",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Чудово!",
+      "Respeecher/ukrainian-data2vec-asr": "чудово",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "чудово",
+      "Yehor/w2v-xls-r-uk": "чудово"
+    }
+  },
+  {
+    "id": "sample_115",
+    "audio_file": "sample_115.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "А тепер останнє завдання.",
+    "normalized_text": "А тепер останнє завдання.",
+    "model_scores_wer": {
+      "large-v2": 0.3,
+      "large-v3": 0.3,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.3,
+      "Respeecher/ukrainian-data2vec-asr": 0.3,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3,
+      "Yehor/w2v-xls-r-uk": 0.3
+    },
+    "all_transcriptions": {
+      "large-v2": "А тепер останнє завдання.",
+      "large-v3": "А тепер останнє завдання.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "А тепер останнє завдання.",
+      "Respeecher/ukrainian-data2vec-asr": "а тепер останнє завдання",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а тепер останнє завдання",
+      "Yehor/w2v-xls-r-uk": "а тепер останнє завдання"
+    }
+  },
+  {
+    "id": "sample_116",
+    "audio_file": "sample_116.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Виконайте аналіз змін в надходженнях.",
+    "normalized_text": "Виконайте аналіз змін в надходженнях.",
+    "model_scores_wer": {
+      "large-v2": 0.28,
+      "large-v3": 0.28,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.28,
+      "Respeecher/ukrainian-data2vec-asr": 0.28,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.44,
+      "Yehor/w2v-xls-r-uk": 0.28
+    },
+    "all_transcriptions": {
+      "large-v2": "Виконайте аналіз змін в надходженнях.",
+      "large-v3": "Виконайте аналіз змін в надходженнях.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Виконайте аналіз змін в надходженнях.",
+      "Respeecher/ukrainian-data2vec-asr": "виконайте аналіз змін в надходженнях",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "виконайте аналіз зміну в надходженнях",
+      "Yehor/w2v-xls-r-uk": "виконайте аналіз змін в надходженнях"
+    }
+  },
+  {
+    "id": "sample_117",
+    "audio_file": "sample_117.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Наведіть приклади ситуації, коли надходження в родині можуть змінитися.",
+    "normalized_text": "Наведіть приклади ситуації, коли надходження в родині можуть змінитися.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.2,
+      "Yehor/w2v-xls-r-uk": 0.2
+    },
+    "all_transcriptions": {
+      "large-v2": "Наведіть приклади ситуації, коли надходження в родині можуть змінитися.",
+      "large-v3": "Наведіть приклади ситуації, коли надходження в родині можуть змінитися.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Наведіть приклади ситуації, коли надходження в родині можуть змінитися.",
+      "Respeecher/ukrainian-data2vec-asr": "наведіть приклади ситуації коли надходження в родині можуть змінитися",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "наведіть приклади ситуації коли надходження в родині можуть змінитися",
+      "Yehor/w2v-xls-r-uk": "наведіть приклади ситуації коли надходження в родині можуть змінитися"
+    }
+  },
+  {
+    "id": "sample_118",
+    "audio_file": "sample_118.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Опишіть, що могло статися.",
+    "normalized_text": "Опишіть, що могло статися.",
+    "model_scores_wer": {
+      "large-v2": 0.35,
+      "large-v3": 0.35,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.35,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.8667,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "Опишіть, що могло статися.",
+      "large-v3": "Опишіть, що могло статися.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Опишіть, що могло статися.",
+      "Respeecher/ukrainian-data2vec-asr": "опишіть що могло статися",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "опишіть що моглостатися",
+      "Yehor/w2v-xls-r-uk": "опишіть що могло статися"
+    }
+  },
+  {
+    "id": "sample_119",
+    "audio_file": "sample_119.wav",
+    "consensus_model": "Respeecher/ukrainian-data2vec-asr",
+    "is_tie_break": true,
+    "text": "чому змінилися доходи яких заходів можна вжити для збереження фінансової стабільності",
+    "normalized_text": "чому змінилися доходи яких заходів можна вжити для збереження фінансової стабільності",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2909,
+      "Respeecher/ukrainian-data2vec-asr": 0.1818,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1818,
+      "Yehor/w2v-xls-r-uk": 0.1818
+    },
+    "all_transcriptions": {
+      "large-v2": "Чому змінилися доходи, яких заходів можна вжити для збереження фінансової стабільності?",
+      "large-v3": "Чому змінилися доходи, яких заходів можна вжити для збереження фінансової стабільності?",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Чому змінилися доходи? Яких заходів можна вжити для збереження фінансової стабільності?",
+      "Respeecher/ukrainian-data2vec-asr": "чому змінилися доходи яких заходів можна вжити для збереження фінансової стабільності",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "чому змінилися доходи яких заходів можна вжити для збереження фінансової стабільності",
+      "Yehor/w2v-xls-r-uk": "чому змінилися доходи яких заходів можна вжити для збереження фінансової стабільності"
+    }
+  },
+  {
+    "id": "sample_120",
+    "audio_file": "sample_120.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Поставте відео на паузу та виконайте завдання.",
+    "normalized_text": "Поставте відео на паузу та виконайте завдання.",
+    "model_scores_wer": {
+      "large-v2": 0.2,
+      "large-v3": 0.2,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2,
+      "Respeecher/ukrainian-data2vec-asr": 0.2286,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.3714,
+      "Yehor/w2v-xls-r-uk": 0.2286
+    },
+    "all_transcriptions": {
+      "large-v2": "Поставте відео на паузу та виконайте завдання.",
+      "large-v3": "Поставте відео на паузу та виконайте завдання.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Поставте відео на паузу та виконайте завдання.",
+      "Respeecher/ukrainian-data2vec-asr": "поставте відео на паузу та виконайте завдання",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "поставти відао на паузу та виконайте завдання",
+      "Yehor/w2v-xls-r-uk": "поставте відео на паузу та виконайте завдання"
+    }
+  },
+  {
+    "id": "sample_121",
+    "audio_file": "sample_121.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Ви добре попрацювали.",
+    "normalized_text": "Ви добре попрацювали.",
+    "model_scores_wer": {
+      "large-v2": 0.4,
+      "large-v3": 0.4,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.4,
+      "Respeecher/ukrainian-data2vec-asr": 0.4,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.4,
+      "Yehor/w2v-xls-r-uk": 0.4
+    },
+    "all_transcriptions": {
+      "large-v2": "Ви добре попрацювали.",
+      "large-v3": "Ви добре попрацювали.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Ви добре попрацювали.",
+      "Respeecher/ukrainian-data2vec-asr": "ви добре попрацювали",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "ви добре попрацювали",
+      "Yehor/w2v-xls-r-uk": "ви добре попрацювали"
+    }
+  },
+  {
+    "id": "sample_122",
+    "audio_file": "sample_122.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "Отже,",
+    "normalized_text": "Отже,",
+    "model_scores_wer": {
+      "large-v2": 1.0,
+      "large-v3": 0.8,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.8,
+      "Respeecher/ukrainian-data2vec-asr": 1.0,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.8,
+      "Yehor/w2v-xls-r-uk": 0.8
+    },
+    "all_transcriptions": {
+      "large-v2": "ОДЖЕ",
+      "large-v3": "Отже,",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Отже,",
+      "Respeecher/ukrainian-data2vec-asr": "отдже",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "отже",
+      "Yehor/w2v-xls-r-uk": "отже"
+    }
+  },
+  {
+    "id": "sample_123",
+    "audio_file": "sample_123.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "Ми детально розглянули трудові та нетрудові надходження",
+    "normalized_text": "Ми детально розглянули трудові та нетрудові надходження",
+    "model_scores_wer": {
+      "large-v2": 0.2571,
+      "large-v3": 0.1714,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.2571,
+      "Respeecher/ukrainian-data2vec-asr": 0.1714,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1714,
+      "Yehor/w2v-xls-r-uk": 0.2857
+    },
+    "all_transcriptions": {
+      "large-v2": "Ми детально розглянули трудові та нетрудові надходження.",
+      "large-v3": "Ми детально розглянули трудові та нетрудові надходження",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Ми детально розглянули трудові та нетрудові надходження,",
+      "Respeecher/ukrainian-data2vec-asr": "ми детально розглянули трудові та нетрудові надходження",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "ми детально розглянули трудові та нетрудові надходження",
+      "Yehor/w2v-xls-r-uk": "ми детально розглянули трудові та нетрдові надходження"
+    }
+  },
+  {
+    "id": "sample_124",
+    "audio_file": "sample_124.wav",
+    "consensus_model": "large-v3",
+    "is_tie_break": true,
+    "text": "а також вивчили, як зміни в доходах можуть впливати на фінансову стабільність родини.",
+    "normalized_text": "а також вивчили, як зміни в доходах можуть впливати на фінансову стабільність родини.",
+    "model_scores_wer": {
+      "large-v2": 0.1692,
+      "large-v3": 0.1077,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1077,
+      "Respeecher/ukrainian-data2vec-asr": 0.1231,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1385,
+      "Yehor/w2v-xls-r-uk": 0.1231
+    },
+    "all_transcriptions": {
+      "large-v2": "А також вивчили, як зміни в доходах можуть впливати на фінансову стабільність родини.",
+      "large-v3": "а також вивчили, як зміни в доходах можуть впливати на фінансову стабільність родини.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "а також вивчили, як зміни в доходах можуть впливати на фінансову стабільність родини.",
+      "Respeecher/ukrainian-data2vec-asr": "а також вивчили як зміни в доходах можуть впливати на фінансову стабільність родини",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "а також вивчали як зміни в доходах можуть впливати на фінансову стабільність родини",
+      "Yehor/w2v-xls-r-uk": "а також вивчили як зміни в доходах можуть впливати на фінансову стабільність родини"
+    }
+  },
+  {
+    "id": "sample_125",
+    "audio_file": "sample_125.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Сподіваюся, що ви здобули корисні знання для ефективного планування своїх фінансів.",
+    "normalized_text": "Сподіваюся, що ви здобули корисні знання для ефективного планування своїх фінансів.",
+    "model_scores_wer": {
+      "large-v2": 0.1091,
+      "large-v3": 0.1091,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.1091,
+      "Respeecher/ukrainian-data2vec-asr": 0.1091,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.1091,
+      "Yehor/w2v-xls-r-uk": 0.1091
+    },
+    "all_transcriptions": {
+      "large-v2": "Сподіваюся, що ви здобули корисні знання для ефективного планування своїх фінансів.",
+      "large-v3": "Сподіваюся, що ви здобули корисні знання для ефективного планування своїх фінансів.",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Сподіваюся, що ви здобули корисні знання для ефективного планування своїх фінансів.",
+      "Respeecher/ukrainian-data2vec-asr": "сподіваюся що ви здобули корисні знання для ефективного планування своїх фінансів",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "сподіваюся що ви здобули корисні знання для ефективного планування своїх фінансів",
+      "Yehor/w2v-xls-r-uk": "сподіваюся що ви здобули корисні знання для ефективного планування своїх фінансів"
+    }
+  },
+  {
+    "id": "sample_126",
+    "audio_file": "sample_126.wav",
+    "consensus_model": "large-v2",
+    "is_tie_break": true,
+    "text": "Бажаю успіхів, до нових зустрічей!",
+    "normalized_text": "Бажаю успіхів, до нових зустрічей!",
+    "model_scores_wer": {
+      "large-v2": 0.36,
+      "large-v3": 0.36,
+      "deepdml/faster-whisper-large-v3-turbo-ct2": 0.36,
+      "Respeecher/ukrainian-data2vec-asr": 0.36,
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": 0.36,
+      "Yehor/w2v-xls-r-uk": 0.36
+    },
+    "all_transcriptions": {
+      "large-v2": "Бажаю успіхів, до нових зустрічей!",
+      "large-v3": "Бажаю успіхів, до нових зустрічей!",
+      "deepdml/faster-whisper-large-v3-turbo-ct2": "Бажаю успіхів, до нових зустрічей!",
+      "Respeecher/ukrainian-data2vec-asr": "бажаю успіхів до нових зустрічей",
+      "anton-l/wav2vec2-large-xlsr-53-ukrainian": "бажаю успіхів до нових зустрічей",
+      "Yehor/w2v-xls-r-uk": "бажаю успіхів до нових зустрічей"
+    }
+  }
+]
